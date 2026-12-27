@@ -1,0 +1,613 @@
+ticket_id,received_date,returned_date,customer_name,customer_email,branch,service,labor_hours,hourly_rate,discount_pct,total_charged,payment_method,status,rating,notes
+T-1001,02/11/2025,2025-02-15,Irene Grange,irene.grange@example.org,Old Town,Full service,2.75,48,20%,105.60,Card,Returned,,
+T-1044,2025-06-27,2025-07-02,Dario Ekholm,dario.ekholm@example.net,Station,Brake adjustment,1.25,46,0%,57.50,Card,Returned,,"Asked for a quote first, then said yes"
+T-1002,2025-03-24,2025-03-31,Farid Stone,farid.stone@example.net,Station,Full service,2,46,10%,82.80,Cash,Returned,,
+T-1003,05/03/2025,2025-05-09,Marta Ibarra,marta.ibarra@example.org,Old Town,Gear tuning,1.5,48,0%,72.00,Cash,Returned,4,Prefers a call in the morning
+T-1004,2025-02-02,2025-02-05,Quinn Lund,quinn.lund@example.org,Old Town,Brake adjustment,1.5,48,0%,72.00,Cash,Returned,4,Second visit this year
+T-1005,2025-10-28,2025-11-01,Alma Lund,alma.lund@example.com,Station,Wheel truing,1.5,46,0%,69.00,Cash,Returned,4,
+T-1006,2025-08-24,2025-08-29,Jonas Grange,jonas.grange@example.net,Station,Full service,2.25,46,0%,103.50,Transfer,Returned,4,Prefers a call in the morning
+T-1070,"Sep 13, 2025",,Quinn Vidal,quinn.vidal@example.org,Station,Wheel truing,1,46,20%,36.80,Transfer,Waiting for parts,,Noise when pedalling uphill
+T-1008,2025-10-14,2025-10-17,Olga Grange,olga.grange@example.net,Old Town,Full service,2.5,48,15%,102.00,Cash,Returned,4,"Bike left without a lock, stored inside"
+T-1009,2025-03-15,,Hassan Faro,hassan.faro@example.com,Old Town,Wheel truing,1.5,48,0%,72.00,Transfer,In repair,,Noise when pedalling uphill
+T-1010,2025-02-08,2025-02-17,Farid Kessler,farid.kessler@example.org,Riverside,Wheel truing,1.75,44,0%,77.00,Cash,Returned,n/a,Wants the old parts back
+T-1011,1746014400,2025-04-11,Olga Reyes,olga.reyes@example.com,Riverside,Puncture repair,0.5,44,10%,19.80,Transfer,Returned,5,
+T-1012,2025-06-06,2025-06-08,Quinn Jansen,quinn.jansen@example.net,Old Town,Gear tuning,1.5,48,10%,64.80,CARD,Returned,4,Prefers a call in the morning
+T-1013,2025-03-30,2025-03-31,Kira Quist,kira.quist@example.org,Riverside,Full service,2,44,20%,70.40,Card,Returned,4,
+T-1014,2025-11-27,2025-12-02,Sami Lund,sami.lund@example.com,Old Town,Wheel truing,1.75,48,10%,75.60,Card,Returned,3,
+T-1015,2025-02-13,2025-02-22,Jonas Jansen,jonas.jansen@example.org,Riverside,Brake adjustment,0.75,44,0%,33.00,Transfer,Returned,3,
+T-1016,"May 15, 2025",,Rosa Ekholm,rosa.ekholm@example.org,Riverside,Wheel truing,1.5,44,0%,66.00,Transfer,In repair,,Second visit this year
+T-1017,"Nov 07, 2025",2025-11-13,Kira Castell,kira.castell@example.com,Old Town,Puncture repair,0.5,48,20%,19.20,Cash,Returned,5,Front tube replaced
+T-1018,07/24/2025,2025-07-30,Dario Jansen,dario.jansen@example.net,Old Town,Wheel truing,1.75,48,10%,75.60,cash,Returned,3,
+T-1019,04/13/2025,2025-04-19,Jonas Ekholm,jonas.ekholm@example.net,Old Town,Puncture repair,1,48,15%,40.80,Card,Returned,4,
+T-1020,08-02-2025,,Marta Ibarra,marta.ibarra@example.com,Riverside,Gear tuning,1,44,20%,35.20,Transfer,Waiting for parts,,Prefers a call in the morning
+T-1021,2025-12-08,2025-12-12,Greta Ekholm,greta.ekholm@example.net,Station,Wheel truing,1,46,0%,46.00,Cash,Returned,4,"Asked for a quote first, then said yes"
+T-1022,08/27/2025,2025-08-29,Rosa Stone,rosa.stone@example.com,RIVERSIDE,Brake adjustment,1.25,44,0%,55.00,Transfer,Returned,,Second visit this year
+T-1023,06/14/2025,,Tessa Kessler,tessa.kessler@example.net,OLD TOWN,Wheel truing,1.25,48,0%,60.00,Transfer,Waiting for parts,,Noise when pedalling uphill
+T-1024,2025-03-27,,Farid Kessler,farid.kessler@example.net,Old Town,Brake adjustment,1,48,0%,48.00,Card,In repair,,
+T-1025,2025-03-14,,Dario Vidal,dario.vidal@example.net,Old Town,Puncture repair,0.5,48,0%,24.00,Transfer,In repair,,Wants the old parts back
+T-1026,"Sep 24, 2025",2025-09-26,Irene Castell,irene.castell@example.org,Riverside,Brake adjustment,1.5,44,0%,66.00,Transfer,Returned,,
+T-1027,"Jun 21, 2025",2025-06-24,Alma Vidal,alma.vidal@example.net,Riverside,Wheel truing,1.25,44,0%,55.00,Cash,Returned,,"Asked for a quote first, then said yes"
+T-1028,2025-12-05,2025-12-08,Nils Holt,,Old Town,Gear tuning,1.5,48,0%,72.00,Cash,Returned,5,Prefers a call in the morning
+T-1029,08/25/2025,2025-08-27,Kira Holt,kira.holt@example.net,Riverside,Gear tuning,2,44,0%,88.00,Card,Returned,2,Front tube replaced
+T-1030,2025-08-28,2025-08-31,Alma Grange,alma.grange@example.org,Station,Gear tuning,1.5,46,15%,58.65,Card,Returned,3,"Asked for a quote first, then said yes"
+T-1031,2025-05-06,2025-05-11,Alma Okoro,alma.okoro@example.net,Station,Puncture repair,0.75,46,10%,34.50,Card,Returned,,"Bike left without a lock, stored inside"
+T-1032,2025-11-14,2025-11-21,Quinn Kessler,quinn.kessler@example.org,Riverside,Brake adjustment,0.75,44,0%,33.00,Card,Returned,3,Wants the old parts back
+T-1033,2025-03-18,2025-03-20,Nils Lund,nils.lund@example.net,Old Town,Wheel truing,2,48,10%,86.40,Transfer,Returned,,Prefers a call in the morning
+T-1034,1760011200,2025-10-18,Hassan Jansen,hassan.jansen@example.org,Station,Brake adjustment,0.75,46,0%,34.50,Cash,Returned,,Prefers a call in the morning
+T-1281,"May 23, 2025",,Farid Grange,farid.grange@example.com,Old Town,Puncture repair,0.5,48,0%,24.00,Card,Waiting for parts,,Front tube replaced
+T-1035,2025-07-15,2025-07-22,Jonas Quist,jonas.quist@example.org,Riverside,Gear tuning,1.75,44,0%,77.00,Transfer,Returned,5,"Bike left without a lock, stored inside"
+T-1036,1746273600,2025-05-08,Nils Ibarra,,Station,Gear tuning,1.25,46,0%,57.50,Transfer,Returned,4,Prefers a call in the morning
+T-1037,2025-07-09,2025-07-18,Farid Jansen,farid.jansen@example.org,Old Town,Wheel truing,1.75,48,10%,84.00,Card,Returned,,Wants the old parts back
+T-1038,2025-09-08,,Marta Quist,,Station,Full service,3,46,0%,138.00,Transfer,Waiting for parts,,Second visit this year
+T-1039,2025-05-28,2025-05-29,Quinn Lund,quinn.lund@example.org,Old Town,Puncture repair,1,48,0%,48.00,Transfer,Returned,,Wants the old parts back
+T-1040,2025-11-12,2025-11-19,Greta Holt,greta.holt@example.net,Riverside,Gear tuning,1,44,15%,37.40,Transfer,Returned,5,Wants the old parts back
+T-1041,03/09/2025,2025-03-17,Kira Dorn,kira.dorn@example.org,Old Town,Brake adjustment,1.5,48,0%,72.00,Transfer,Returned,5,Second visit this year
+T-1042,09/28/2025,2025-10-03,Rosa Grange,rosa.grange@example.net,Station,Full service,3,46,15%,117.30,Card,Returned,3,Prefers a call in the morning
+T-1043,2025-08-16,2025-08-18,Jonas Kessler,jonas.kessler@example.org,Riverside,Puncture repair,0.5,44,0%,22.00,Card,Returned,,Front tube replaced
+T-1044,2025-06-27,2025-07-02,Dario Ekholm,dario.ekholm@example.net,Station,Brake adjustment,1.25,46,0%,57.50,Card,Returned,,"Asked for a quote first, then said yes"
+T-1045,1752235200,2025-07-18,Dario Arden,dario.arden@example.org,Station,Wheel truing,1.25,46,10%,51.75,Transfer,Returned,3,
+T-1046,2025-02-28,2025-03-03,Pablo Moreau,pablo.moreau@example.com,Old Town,Wheel truing,1.5,48,0%,72.00,Card,Returned,4,"Asked for a quote first, then said yes"
+T-1047,2025-08-10,2025-08-19,Nils Nyberg,nils.nyberg@example.net,Old Town,Puncture repair,1,48,10%,43.20,Transfer,Returned,5,Wants the old parts back
+T-1048,2025-04-01,2025-04-09,Dario Ibarra,dario.ibarra@example.org,Old Town,Puncture repair,1,48,0%,48.00,Transfer,Returned,n/a,Second visit this year
+T-1049,"Aug 21, 2025",2025-08-26,Hassan Moreau,hassan.moreau@example.com,Old Town,Gear tuning,1.5,48,0%,72.00,card,Returned,3,Noise when pedalling uphill
+T-1456,28-10-2025,,Jonas Faro,jonas.faro@example.net,Old Town,Full service,2.75,48,20%,105.60,Transfer,In repair,,
+T-1050,10/03/2025,,Dario Nyberg,dario.nyberg@example.com,Riverside,Full service,3,44,0%,132.00,transfer,Waiting for parts,,Wants the old parts back
+T-1051,2025-03-23,2025-03-09,Sami Jansen,sami.jansen@example.org,Riverside,Wheel truing,2.25,44,0%,99.00,Transfer,Returned,3,"Bike left without a lock, stored inside"
+T-1052,2025-02-16,2025-02-21,Irene Quist,irene.quist@example.com,Riverside,Wheel truing,1.25,44,15%,55.00,Transfer,Returned,4,Second visit this year
+T-1529,2025-09-24,2025-09-28,Nils Ibarra,nils.ibarra@example.org,Riverside,Wheel truing,1,44,0%,44.00,Card,Returned,,Front tube replaced
+T-1053,2025-07-27,2025-08-03,Irene Ibarra,irene.ibarra@example.org,Station,Puncture repair,1,46,0%,46.00,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1054,2025-10-15,2025-10-19,Carla Lund,carla.lund@example.com,Riverside,Puncture repair,1,44,15%,37.40,Cash,Returned,,"Asked for a quote first, then said yes"
+T-1055,"Jun 21, 2025",2025-06-28,Jonas Castell,jonas.castell@example.com,Old Town,Gear tuning,1,48,0%,48.00,Cash,Returned,,
+T-1056,2025-09-13,2025-09-16,Dario Castell,dario.castell@example.net,Station,Wheel truing,2.25,46,0%,103.50,Card,Returned,4,Second visit this year
+T-1057,"Jan 18, 2025",2025-01-27,Sami Moreau,sami.moreau@example.com,Riverside,Wheel truing,1.25,44,0%,55.00,Transfer,Returned,5,
+T-1058,2025-12-06,2025-12-12,Pablo Nyberg,pablo.nyberg@example.org,Old Town,Gear tuning,1,48,0%,48.00,cash,Returned,4,"Bike left without a lock, stored inside"
+T-1059,02-04-2025,2025-04-06,Olga Kessler,olga.kessler@example.com,Riverside,Brake adjustment,1.25,44,15%,46.75,Card,Returned,,Front tube replaced
+T-1060,"Nov 08, 2025",2025-10-29,Greta Vidal,greta.vidal@example.com,Station,Puncture repair,1,46,10%,41.40,Transfer,Returned,3,
+T-1061,1737115200,2025-01-25,Marta Arden,,Station,Brake adjustment,0.75,46,0%,34.50,Transfer,Returned,4,
+T-1062,2025-02-05,2025-02-08,Pablo Faro,pablo.faro@example.org,Station,Wheel truing,2.25,46,0%,103.50,Transfer,Returned,4,Prefers a call in the morning
+T-1079,2025-06-21,,Farid Ekholm,farid.ekholm@example.net,Old Town,Wheel truing,1.75,48,0%,84.00,Cash,In repair,,Prefers a call in the morning
+T-1064,2025-11-28,2025-12-06,Dario Okoro,,Riverside,Gear tuning,1.5,44,0%,66.00,Card,Returned,3,Prefers a call in the morning
+T-1065,11/08/2025,2025-11-12,Irene Ibarra,irene.ibarra@example.com,Old Town,Wheel truing,2,48,0%,96.00,Card,Returned,n/a,"Asked for a quote first, then said yes"
+T-1066,2025-06-08,2025-06-11,Bruno Ekholm,bruno.ekholm@example.com,old town,Puncture repair,0.75,48,10%,32.40,Transfer,Returned,2,Wants the old parts back
+T-1067,05/24/2025,2025-05-25,Kira Jansen,kira.jansen@example.net,Riverside,Brake adjustment,1.5,44,15%,56.10,Transfer,Returned,2,Wants the old parts back
+T-1068,2025-01-15,2025-01-23,Rosa Bloom,rosa.bloom@example.com,Station,Brake adjustment,1.25,46,0%,57.50,cash,Returned,4,Noise when pedalling uphill
+T-1069,05/07/2025,2025-05-09,Tessa Bloom,tessa.bloom@example.com,station,Full service,2.5,46,10%,103.50,Card,Returned,4,Noise when pedalling uphill
+T-1070,"Aug 09, 2025",2025-08-15,Marta Ekholm,marta.ekholm@example.net,Station,Full service,2.75,46,0%,126.50,Card,Returned,3,
+T-1071,2025-11-06,2025-11-14,Jonas Grange,jonas.grange@example.org,Old Town,Full service,2.5,48,0%,120.00,Card,Returned,n/a,"Asked for a quote first, then said yes"
+T-1072,1761739200,2025-11-07,Kira Vidal,kira.vidal@example.com,Old Town,Puncture repair,1,48,0%,48.00,Transfer,Returned,,"Asked for a quote first, then said yes"
+T-1073,2025-02-26,2025-03-02,Farid Faro,farid.faro@example.net,Riverside,Wheel truing,1.25,44,0%,55.00,Transfer,Returned,5,
+T-1074,2025-06-21,2025-06-27,Greta Lund,greta.lund@example.com,Old Town,Puncture repair,0.5,48,0%,24.00,Transfer,Returned,,"Asked for a quote first, then said yes"
+T-1075,1759406400,2025-10-06,Leo Stone,leo.stone@example.org,Station,Gear tuning,1.5,46,10%,69.00,Transfer,Returned,2,Front tube replaced
+T-1076,10/25/2025,,Nils Vidal,nils.vidal@example.org,Riverside,Gear tuning,2,44,20%,70.40,Card,In repair,,"Asked for a quote first, then said yes"
+T-1077,2025-01-14,2025-01-21,Carla Kessler,carla.kessler@example.com,Old Town,Puncture repair,1,48,0%,48.00,Transfer,Returned,4,Noise when pedalling uphill
+T-1078,2025-08-04,,Olga Bloom,olga.bloom@example.org,Old Town,Full service,2.5,48,0%,120.00,Transfer,In repair,,Prefers a call in the morning
+T-1079,1754654400,2025-08-14,Tessa Dorn,tessa.dorn@example.org,Riverside,Gear tuning,1.75,44,0%,77.00,Cash,Returned,5,Wants the old parts back
+T-1080,2025-07-03,2025-07-08,Leo Castell,leo.castell@example.net,Riverside,Brake adjustment,0.75,44,0%,33.00,card,Returned,4,Wants the old parts back
+T-1081,03/29/2025,2025-04-05,Leo Vidal,leo.vidal@example.net,Riverside,Brake adjustment,0.75,44,15%,33.00,Transfer,Returned,2,Second visit this year
+T-1082,2025-03-12,2025-03-21,Quinn Reyes,quinn.reyes@example.org,Station,Puncture repair,1,46,20%,36.80,Card,Returned,5,"Bike left without a lock, stored inside"
+T-1083,2025-02-01,2025-02-05,Elsa Moreau,elsa.moreau@example.net,Old Town,Puncture repair,1,48,0%,48.00,Card,Returned,3,"Bike left without a lock, stored inside"
+T-1084,2025-10-18,2025-10-20,Alma Vidal,alma.vidal@example.org,Riverside,Full service,2,44,0%,88.00,Transfer,Returned,4,Second visit this year
+T-1085,2025-02-07,,Pablo Stone,pablo.stone@example.org,Riverside,Full service,3,44,0%,132.00,Card,In repair,,Wants the old parts back
+T-1086,1754136000,2025-08-11,Rosa Holt,rosa.holt@example.net,Old Town,Puncture repair,0.5,48,15%,20.40,CARD,Returned,3,"Asked for a quote first, then said yes"
+T-1307,10/29/2025,2025-11-04,Bruno Grange,bruno.grange@example.net,Old Town,Puncture repair,1,48,0%,48.00,Cash,Returned,,
+T-1087,2025-07-08,2025-07-11,Bruno Quist,bruno.quist@example.net,Station,Full service,2,46,0%,92.00,Transfer,Returned,,
+T-1088,2025-04-12,2025-04-15,Kira Dorn,,Old Town,Full service,2,48,0%,96.00,Card,Returned,,Front tube replaced
+T-1089,2025-06-08,2025-06-13,Sami Moreau,sami.moreau@example.com,STATION,Wheel truing,2.25,46,0%,103.50,Cash,Returned,4,
+T-1090,"Jan 31, 2025",2025-02-02,Kira Vidal,,Riverside,Gear tuning,2,44,0%,88.00,Transfer,Returned,,
+T-1091,2025-10-19,2025-10-22,Bruno Nyberg,,Station,Full service,2.75,46,0%,126.50,Card,Returned,5,"Bike left without a lock, stored inside"
+T-1314,14-07-2025,2025-07-19,Leo Lund,leo.lund@example.net,Old Town,Gear tuning,1,48,20%,38.40,Cash,Returned,4,
+T-1092,2025-02-05,2025-02-14,Rosa Lund,rosa.lund@example.net,Old Town,Brake adjustment,1.5,48,15%,72.00,Card,Returned,3,
+T-1093,2025-12-02,2025-12-11,Rosa Arden,rosa.arden@example.net,Riverside,Brake adjustment,0.75,44,20%,26.40,Transfer,Returned,4,
+T-1094,1739188800,2025-02-16,Jonas Faro,jonas.faro@example.org,Riverside,Wheel truing,1.5,44,0%,66.00,Cash,Returned,5,Wants the old parts back
+T-1095,2025-02-24,2025-03-05,Jonas Moreau,jonas.moreau@example.net,Station,Brake adjustment,1,46,0%,46.00,Transfer,Returned,2,Noise when pedalling uphill
+T-1096,"Feb 12, 2025",2025-02-15,Rosa Lund,rosa.lund@example.net,Riverside,Wheel truing,1,44,15%,37.40,Card,Returned,3,Prefers a call in the morning
+T-1097,03/21/2025,,Carla Bloom,,Riverside,Puncture repair,0.75,44,0%,33.00,Cash,In repair,,"Asked for a quote first, then said yes"
+T-1098,02-07-2025,2025-07-09,Kira Ekholm,kira.ekholm@example.net,Old Town,Brake adjustment,1,48,0%,48.00,Cash,Returned,3,Noise when pedalling uphill
+T-1099,2025-06-22,2025-06-29,Irene Lund,irene.lund@example.org,Old Town,Puncture repair,0.75,48,0%,36.00,Card,Returned,3,Prefers a call in the morning
+T-1100,2025-07-19,2025-07-25,Leo Holt,leo.holt@example.net,Station,Puncture repair,0.75,46,0%,34.50,Cash,Returned,n/a,"Bike left without a lock, stored inside"
+T-1101,09/28/2025,2025-10-06,Sami Bloom,,Station,Puncture repair,1,46,0%,46.00,Transfer,Returned,4,"Asked for a quote first, then said yes"
+T-1102,2025-08-10,2025-08-18,Irene Ibarra,irene.ibarra@example.net,Riverside,Gear tuning,1.5,44,0%,66.00,Transfer,Returned,n/a,Second visit this year
+T-1103,14-11-2025,2025-11-19,Dario Castell,dario.castell@example.org,Station,Wheel truing,1.75,46,0%,80.50,Card,Returned,2,Wants the old parts back
+T-1104,2025-06-19,2025-06-11,Hassan Reyes,hassan.reyes@example.com,Riverside,Wheel truing,1.25,44,0%,55.00,Transfer,Returned,2,
+T-1105,11/26/2025,2025-12-05,Greta Ibarra,greta.ibarra@example.com,Old Town,Full service,2.25,48,15%,91.80,card,Returned,,"Bike left without a lock, stored inside"
+T-1106,08-06-2025,2025-06-16,Farid Arden,farid.arden@example.com,Riverside,Gear tuning,1.5,44,20%,52.80,Cash,Returned,4,"Bike left without a lock, stored inside"
+T-1107,2025-09-10,2025-09-19,Greta Ibarra,greta.ibarra@example.com,Old Town,Full service,2.25,48,0%,108.00,CARD,Returned,5,"Bike left without a lock, stored inside"
+T-1108,1759233600,2025-10-04,Irene Stone,irene.stone@example.net,Old Town,Brake adjustment,1.25,48,0%,60.00,Card,Returned,5,Wants the old parts back
+T-1109,11-09-2025,2025-09-12,Carla Nyberg,carla.nyberg@example.net,Old Town,Puncture repair,0.5,48,0%,24.00,Transfer,Returned,3,Noise when pedalling uphill
+T-1110,1743422400,2025-03-29,Carla Jansen,carla.jansen@example.com,Riverside,Puncture repair,0.5,44,15%,18.70,Cash,Returned,5,Noise when pedalling uphill
+T-1111,1740744000,2025-03-06,Tessa Okoro,tessa.okoro@example.com,Old Town,Gear tuning,1.5,48,0%,72.00,Card,Returned,4,Wants the old parts back
+T-1112,10-01-2025,2025-01-11,Jonas Stone,jonas.stone@example.org,Riverside,Brake adjustment,0.75,44,0%,33.00,Card,Returned,,Wants the old parts back
+T-1113,23-03-2025,2025-03-31,Greta Quist,greta.quist@example.org,Old Town,Puncture repair,0.5,48,0%,24.00,Cash,Returned,3,Wants the old parts back
+T-1114,06-08-2025,2025-08-08,Leo Faro,leo.faro@example.com,Old Town,Wheel truing,1.25,48,0%,60.00,Card,Returned,,Front tube replaced
+T-1115,2025-03-28,2025-04-06,Farid Stone,farid.stone@example.com,Station,Puncture repair,30,46,0%,23.00,Cash,Returned,,Wants the old parts back
+T-1116,"Jun 19, 2025",2025-06-21,Rosa Lund,rosa.lund@example.org,Old Town,Wheel truing,1.5,48,0%,72.00,Card,Returned,5,Noise when pedalling uphill
+T-1117,2025-08-06,2025-08-11,Marta Stone,marta.stone@example.net,Riverside,Wheel truing,2,44,0%,88.00,Card,Returned,4,Front tube replaced
+T-1118,2025-06-30,,Carla Kessler,carla.kessler@example.net,Station,Wheel truing,2.25,46,0%,103.50,Card,In repair,,"Bike left without a lock, stored inside"
+T-1119,2025-12-04,2025-12-07,Irene Arden,irene.arden@example.net,Old Town,Puncture repair,0.75,48,0%,36.00,transfer,Returned,2,
+T-1120,04/28/2025,2025-04-30,Marta Jansen,marta.jansen@example.net,Riverside,Wheel truing,1.75,44,20%,61.60,TRANSFER,Returned,4,Second visit this year
+T-1121,2025-01-23,2025-01-15,Leo Prado,leo.prado@example.net,Station,Gear tuning,1.25,46,15%,48.88,Cash,Returned,5,Front tube replaced
+T-1122,2025-05-07,2025-05-14,Elsa Ibarra,elsa.ibarra@example.org,Station,Gear tuning,1,46,0%,46.00,cash,Returned,,Second visit this year
+T-1123,2025-10-26,2025-10-31,Pablo Jansen,pablo.jansen@example.org,Old Town,Full service,2.75,48,0%,132.00,Transfer,Returned,3,
+T-1124,1756555200,2025-08-11,Jonas Jansen,jonas.jansen@example.com,Riverside,Gear tuning,1,44,0%,44.00,Card,Returned,,Prefers a call in the morning
+T-1125,2025-04-15,2025-04-17,Irene Bloom,irene.bloom@example.com,Station,Puncture repair,0.75,46,0%,34.50,Transfer,Returned,4,Wants the old parts back
+T-1126,2025-12-04,2025-12-06,Hassan Faro,hassan.faro@example.com,Riverside,Brake adjustment,0.75,44,20%,26.40,Card,Returned,5,
+T-1127,1745928000,2025-05-03,Dario Nyberg,dario.nyberg@example.net,Old Town,Brake adjustment,1,48,0%,48.00,Cash,Returned,5,Wants the old parts back
+T-1128,2025-04-25,2025-04-26,Marta Stone,marta.stone@example.net,Station,Full service,2.5,46,20%,92.00,Transfer,Returned,3,"Bike left without a lock, stored inside"
+T-1129,09/11/2025,2025-09-13,Jonas Ekholm,jonas.ekholm@example.org,Station,Full service,2.25,46,0%,103.50,Cash,Returned,4,
+T-1130,30-05-2025,,Kira Arden,kira.arden@example.org,old town,Brake adjustment,1.5,48,15%,61.20,Card,In repair,,Noise when pedalling uphill
+T-1131,2025-07-08,2025-07-09,Hassan Prado,hassan.prado@example.net,Riverside,Brake adjustment,0.75,44,0%,33.00,Transfer,Returned,2,
+T-1132,2025-11-15,2025-11-21,Rosa Dorn,rosa.dorn@example.org,Old Town,Gear tuning,1,48,0%,48.00,Cash,Returned,3,"Bike left without a lock, stored inside"
+T-1133,2025-03-26,2025-04-03,Jonas Faro,jonas.faro@example.org,Station,Gear tuning,1.75,46,15%,68.42,Transfer,Returned,4,Second visit this year
+T-1134,28-10-2025,2025-10-15,Kira Arden,kira.arden@example.com,Old Town,Puncture repair,0.5,48,0%,24.00,Transfer,Returned,4,Second visit this year
+T-1135,08/10/2025,,Olga Holt,olga.holt@example.net,Old Town,Gear tuning,1.25,48,0%,60.00,transfer,In repair,,Front tube replaced
+T-1136,2025-10-09,2025-10-15,Elsa Jansen,elsa.jansen@example.org,Riverside,Brake adjustment,1,44,0%,44.00,Cash,Returned,3,Prefers a call in the morning
+T-1137,"Mar 31, 2025",2025-04-03,Elsa Dorn,elsa.dorn@example.net,Station,Full service,2.5,46,0%,115.00,Transfer,Returned,5,"Asked for a quote first, then said yes"
+T-1138,07/27/2025,2025-08-03,Dario Ibarra,dario.ibarra@example.com,Old Town,Gear tuning,2,48,0%,96.00,TRANSFER,Returned,3,Front tube replaced
+T-1139,2025-02-11,2025-02-12,Olga Vidal,olga.vidal@example.com,Old Town,Brake adjustment,1,48,0%,48.00,cash,Returned,3,
+T-1140,2025-05-07,2025-05-15,Leo Ibarra,leo.ibarra@example.org,Station,Full service,2.25,46,0%,103.50,Transfer,Returned,3,"Asked for a quote first, then said yes"
+T-1141,1759579200,2025-10-09,Leo Dorn,leo.dorn@example.com,Station,Full service,3,46,20%,110.40,Cash,Returned,2,"Asked for a quote first, then said yes"
+T-1142,2025-09-10,2025-09-17,Quinn Jansen,quinn.jansen@example.com,Station,Brake adjustment,1,46,0%,46.00,card,Returned,5,Noise when pedalling uphill
+T-1143,2025-06-29,2025-07-08,Dario Holt,,Old Town,Full service,3,48,0%,144.00,Card,Returned,,
+T-1144,08/22/2025,2025-08-29,Olga Bloom,olga.bloom@example.net,Riverside,Brake adjustment,1,44,15%,37.40,Card,Returned,,
+T-1145,2025-04-28,2025-05-04,Greta Moreau,greta.moreau@example.com,Station,Gear tuning,1.5,46,10%,62.10,Cash,Returned,,Second visit this year
+T-1146,05/18/2025,,Irene Castell,irene.castell@example.net,Old Town,Gear tuning,2,48,0%,96.00,cash,In repair,,"Bike left without a lock, stored inside"
+T-1147,"May 14, 2025",2025-05-18,Pablo Kessler,pablo.kessler@example.org,Station,Puncture repair,1,46,15%,39.10,Card,Returned,,"Bike left without a lock, stored inside"
+T-1148,2025-02-11,2025-02-15,Nils Grange,nils.grange@example.net,Riverside,Gear tuning,2,44,0%,88.00,Card,Returned,4,"Bike left without a lock, stored inside"
+T-1149,02/01/2025,2025-02-10,Pablo Dorn,pablo.dorn@example.org,Riverside,Puncture repair,0.75,44,15%,28.05,Transfer,Returned,4,Second visit this year
+T-1150,2025-04-01,2025-04-02,Jonas Lund,jonas.lund@example.net,Old Town,Brake adjustment,1.5,48,0%,72.00,Card,Returned,4,Front tube replaced
+T-1151,10/24/2025,2025-11-01,Bruno Reyes,bruno.reyes@example.com,Old Town,Gear tuning,1.25,48,15%,51.00,Transfer,Returned,2,"Bike left without a lock, stored inside"
+T-1152,2025-03-29,2025-04-07,Olga Prado,olga.prado@example.org,Riverside,Wheel truing,2,44,0%,88.00,Cash,Returned,5,
+T-1153,2025-02-01,2025-02-04,Kira Castell,kira.castell@example.net,Old Town,Gear tuning,1.75,48,10%,84.00,Transfer,Returned,4,Second visit this year
+T-1154,2025-11-29,2025-12-01,Sami Arden,sami.arden@example.org,Station,Gear tuning,1.5,46,10%,62.10,TRANSFER,Returned,4,
+T-1155,1739880000,,Elsa Kessler,elsa.kessler@example.net,Riverside,Puncture repair,0.75,44,0%,33.00,Cash,In repair,,Wants the old parts back
+T-1156,2025-11-05,2025-11-13,Kira Lund,kira.lund@example.net,Station,Gear tuning,2,46,0%,92.00,Cash,Returned,4,"Asked for a quote first, then said yes"
+T-1157,2025-04-05,2025-04-13,Irene Ibarra,irene.ibarra@example.net,Riverside,Full service,2.25,44,0%,99.00,Cash,Returned,3,"Asked for a quote first, then said yes"
+T-1158,2025-06-13,2025-06-14,Nils Grange,,Riverside,Brake adjustment,1.5,44,0%,66.00,Card,Returned,3,Second visit this year
+T-1159,06-04-2025,2025-04-15,Jonas Lund,jonas.lund@example.com,Old Town,Wheel truing,1,48,20%,38.40,Card,Returned,4,Noise when pedalling uphill
+T-1160,2025-03-26,,Jonas Arden,jonas.arden@example.org,Riverside,Gear tuning,1.5,44,0%,66.00,Card,Waiting for parts,,Front tube replaced
+T-1161,"Feb 23, 2025",2025-02-21,Pablo Okoro,pablo.okoro@example.com,Old Town,Wheel truing,1.75,48,0%,84.00,Card,Returned,4,
+T-1162,2025-05-15,,Quinn Quist,quinn.quist@example.net,Station,Brake adjustment,1.5,46,10%,62.10,Cash,Waiting for parts,,Wants the old parts back
+T-1163,07/02/2025,,Greta Vidal,greta.vidal@example.org,RIVERSIDE,Brake adjustment,0.75,44,0%,33.00,Card,Waiting for parts,,Noise when pedalling uphill
+T-1164,2025-06-11,2025-06-12,Leo Prado,leo.prado@example.org,Station,Brake adjustment,1.25,46,0%,57.50,Cash,Returned,3,
+T-1165,2025-02-22,2025-02-27,Pablo Grange,pablo.grange@example.com,station,Brake adjustment,1,46,20%,36.80,Transfer,Returned,4,
+T-1166,1756900800,2025-09-06,Bruno Reyes,bruno.reyes@example.org,Riverside,Wheel truing,60,44,0%,44.00,Card,Returned,3,Second visit this year
+T-1167,2025-09-12,2025-09-21,Carla Bloom,carla.bloom@example.com,Old Town,Wheel truing,1.5,48,10%,72.00,Transfer,Returned,2,Wants the old parts back
+T-1168,2025-08-19,2025-08-27,Dario Ibarra,dario.ibarra@example.com,Old Town,Puncture repair,0.75,48,0%,36.00,Cash,Returned,2,
+T-1169,02/25/2025,2025-03-04,Alma Kessler,,Station,Wheel truing,1.25,46,0%,57.50,Card,Returned,3,"Asked for a quote first, then said yes"
+T-1170,1736164800,,Dario Arden,dario.arden@example.com,Riverside,Brake adjustment,1.5,44,0%,66.00,Transfer,Waiting for parts,,
+T-1171,09-07-2025,2025-07-14,Pablo Bloom,pablo.bloom@example.com,Old Town,Brake adjustment,0.75,48,15%,30.60,Cash,Returned,3,Second visit this year
+T-1172,2025-04-30,2025-05-05,Olga Grange,olga.grange@example.net,Station,Puncture repair,1,46,0%,46.00,Cash,Returned,3,Wants the old parts back
+T-1173,"Jun 29, 2025",2025-07-04,Olga Castell,olga.castell@example.net,Old Town,Puncture repair,1,48,0%,48.00,Transfer,Returned,2,Prefers a call in the morning
+T-1174,10/26/2025,,Nils Kessler,nils.kessler@example.org,Old Town,Puncture repair,0.75,48,20%,28.80,Transfer,Waiting for parts,,Prefers a call in the morning
+T-1175,2025-08-20,2025-08-23,Kira Faro,kira.faro@example.net,Station,Full service,2.25,46,15%,87.97,Card,Returned,5,
+T-1176,2025-11-17,2025-11-25,Alma Holt,alma.holt@example.net,Riverside,Full service,2,44,0%,88.00,Transfer,Returned,5,
+T-1177,2025-08-13,2025-08-22,Irene Holt,irene.holt@example.org,Old Town,Full service,2.25,48,0%,108.00,TRANSFER,Returned,,Front tube replaced
+T-1178,2025-10-11,2025-10-13,Sami Bloom,sami.bloom@example.com,Riverside,Brake adjustment,1.5,44,0%,66.00,Card,Returned,,Front tube replaced
+T-1179,1761048000,2025-10-25,Quinn Prado,quinn.prado@example.com,Old Town,Wheel truing,2,48,15%,81.60,Card,Returned,5,Front tube replaced
+T-1180,2025-05-15,2025-05-22,Elsa Dorn,elsa.dorn@example.org,Station,Brake adjustment,1,46,10%,41.40,TRANSFER,Returned,5,"Asked for a quote first, then said yes"
+T-1181,1760788800,2025-10-19,Nils Arden,nils.arden@example.org,Riverside,Puncture repair,1,44,15%,37.40,Transfer,Returned,2,Front tube replaced
+T-1182,08/08/2025,2025-08-12,Carla Prado,carla.prado@example.com,Riverside,Puncture repair,0.5,44,0%,22.00,Transfer,Returned,n/a,Prefers a call in the morning
+T-1183,2025-06-15,2025-06-24,Irene Faro,irene.faro@example.org,Old Town,Brake adjustment,1,48,20%,38.40,Cash,Returned,5,
+T-1184,09/24/2025,2025-09-29,Kira Quist,kira.quist@example.com,Riverside,Wheel truing,2,44,0%,88.00,CASH,Returned,2,Noise when pedalling uphill
+T-1185,2025-10-07,2025-10-08,Pablo Moreau,pablo.moreau@example.org,STATION,Puncture repair,1,46,0%,46.00,Cash,Returned,5,Prefers a call in the morning
+T-1186,2025-04-08,2025-04-16,Bruno Moreau,bruno.moreau@example.net,Riverside,Wheel truing,1.75,44,20%,61.60,Cash,Returned,,
+T-1187,16-07-2025,2025-07-18,Quinn Lund,quinn.lund@example.net,Riverside,Wheel truing,1.75,44,0%,77.00,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1188,2025-10-04,,Farid Arden,farid.arden@example.net,Station,Full service,2.75,46,20%,126.50,Cash,Waiting for parts,,Noise when pedalling uphill
+T-1189,2025-05-10,2025-05-19,Hassan Faro,hassan.faro@example.org,Station,Brake adjustment,1,46,0%,46.00,Card,Returned,3,
+T-1190,18-04-2025,2025-04-19,Pablo Ekholm,pablo.ekholm@example.org,Riverside,Puncture repair,1,44,0%,44.00,Transfer,Returned,5,"Bike left without a lock, stored inside"
+T-1191,2025-09-20,2025-09-26,Marta Castell,marta.castell@example.net,Old Town,Wheel truing,1.25,48,20%,48.00,Transfer,Returned,,Prefers a call in the morning
+T-1192,2025-10-14,2025-10-17,Sami Kessler,sami.kessler@example.org,Riverside,Wheel truing,1.5,44,20%,52.80,Cash,Returned,,
+T-1193,24-03-2025,2025-03-27,Elsa Faro,elsa.faro@example.org,Riverside,Full service,2,44,10%,88.00,Transfer,Returned,,"Asked for a quote first, then said yes"
+T-1194,15-01-2025,2025-01-21,Leo Quist,leo.quist@example.org,Old Town,Puncture repair,60,48,0%,48.00,Card,Returned,2,Wants the old parts back
+T-1195,2025-03-14,2025-03-16,Sami Moreau,sami.moreau@example.net,OLD TOWN,Gear tuning,2,48,0%,96.00,Card,Returned,3,Wants the old parts back
+T-1196,2025-07-23,,Sami Faro,sami.faro@example.com,Station,Puncture repair,0.75,46,0%,34.50,CASH,In repair,,"Bike left without a lock, stored inside"
+T-1197,2025-02-05,2025-02-12,Elsa Ekholm,elsa.ekholm@example.org,Riverside,Wheel truing,120,44,0%,88.00,Card,Returned,,Front tube replaced
+T-1198,03/11/2025,2025-03-12,Jonas Kessler,jonas.kessler@example.net,Station,Wheel truing,1.5,46,10%,62.10,Card,Returned,4,
+T-1199,2025-02-24,,Marta Stone,marta.stone@example.com,Riverside,Puncture repair,1,44,0%,44.00,Card,Waiting for parts,,
+T-1200,1760184000,2025-10-19,Farid Moreau,farid.moreau@example.com,STATION,Gear tuning,1.75,46,0%,80.50,Transfer,Returned,4,Front tube replaced
+T-1201,2025-05-11,2025-05-19,Alma Arden,alma.arden@example.com,Riverside,Full service,2.75,44,0%,121.00,Transfer,Returned,5,
+T-1202,2025-10-24,2025-11-01,Nils Lund,nils.lund@example.com,Station,Gear tuning,2,46,0%,92.00,Transfer,Returned,3,
+T-1087,2025-07-08,2025-07-11,Bruno Quist,bruno.quist@example.net,Station,Full service,2,46,0%,92.00,Transfer,Returned,,
+T-1203,2025-09-09,,Alma Prado,alma.prado@example.org,Station,Wheel truing,2.25,46,20%,82.80,Transfer,In repair,,Noise when pedalling uphill
+T-1204,"Mar 17, 2025",2025-03-23,Irene Faro,,Riverside,Gear tuning,1.25,44,0%,55.00,Card,Returned,4,
+T-1205,01/13/2025,2025-01-15,Olga Nyberg,olga.nyberg@example.net,Old Town,Puncture repair,1,48,0%,48.00,Card,Returned,n/a,"Bike left without a lock, stored inside"
+T-1206,15-10-2025,2025-10-16,Greta Nyberg,,Station,Brake adjustment,0.75,46,0%,34.50,Card,Returned,5,Noise when pedalling uphill
+T-1207,"Jun 22, 2025",2025-06-30,Farid Nyberg,farid.nyberg@example.net,Riverside,Full service,2.75,44,0%,121.00,Transfer,Returned,4,Noise when pedalling uphill
+T-1208,2025-04-18,2025-04-20,Alma Faro,alma.faro@example.net,Riverside,Wheel truing,2.25,44,15%,84.15,Transfer,Returned,4,Wants the old parts back
+T-1209,30-09-2025,2025-10-04,Nils Holt,nils.holt@example.net,Riverside,Brake adjustment,1,44,0%,44.00,card,Returned,2,Noise when pedalling uphill
+T-1210,2025-04-23,2025-04-24,Olga Faro,olga.faro@example.net,Old Town,Wheel truing,1.5,48,10%,64.80,Cash,Returned,3,"Bike left without a lock, stored inside"
+T-1211,"Aug 29, 2025",2025-09-06,Quinn Ibarra,quinn.ibarra@example.org,Riverside,Brake adjustment,1,44,0%,44.00,Cash,Returned,,Noise when pedalling uphill
+T-1212,"Jul 04, 2025",2025-07-12,Olga Bloom,olga.bloom@example.com,Riverside,Puncture repair,0.5,44,10%,19.80,Transfer,Returned,4,"Asked for a quote first, then said yes"
+T-1213,09-11-2025,2025-11-17,Alma Vidal,alma.vidal@example.org,Old Town,Puncture repair,0.5,48,0%,24.00,Transfer,Returned,3,Noise when pedalling uphill
+T-1214,2025-11-02,2025-11-06,Kira Arden,kira.arden@example.net,Station,Full service,2.5,46,0%,115.00,cash,Returned,,Wants the old parts back
+T-1215,1742472000,2025-03-28,Pablo Ekholm,pablo.ekholm@example.com,Old Town,Brake adjustment,0.75,48,20%,36.00,Transfer,Returned,3,"Asked for a quote first, then said yes"
+T-1216,1743508800,2025-04-05,Bruno Faro,,Station,Wheel truing,2.25,46,0%,103.50,Transfer,Returned,5,
+T-1217,2025-04-10,2025-04-17,Rosa Grange,rosa.grange@example.org,Station,Brake adjustment,1,46,0%,46.00,TRANSFER,Returned,2,Second visit this year
+T-1218,2025-10-12,2025-10-15,Carla Holt,carla.holt@example.org,Station,Puncture repair,0.75,46,20%,27.60,Transfer,Returned,3,
+T-1219,2025-11-04,2025-11-11,Nils Castell,,Riverside,Full service,2.5,44,0%,110.00,Transfer,Returned,,
+T-1220,"Mar 23, 2025",2025-04-01,Pablo Nyberg,pablo.nyberg@example.com,Station,Gear tuning,1.25,46,0%,57.50,Cash,Returned,n/a,Prefers a call in the morning
+T-1221,1739361600,2025-02-15,Marta Prado,marta.prado@example.com,Old Town,Wheel truing,1.75,48,15%,71.40,Cash,Returned,4,Noise when pedalling uphill
+T-1222,2025-03-15,2025-03-22,Jonas Castell,,Station,Gear tuning,1,46,0%,46.00,Card,Returned,,Prefers a call in the morning
+T-1223,2025-05-29,2025-06-02,Dario Nyberg,dario.nyberg@example.com,STATION,Gear tuning,1.5,46,0%,69.00,Card,Returned,,"Bike left without a lock, stored inside"
+T-1224,2025-09-07,2025-09-15,Quinn Ekholm,quinn.ekholm@example.org,Station,Wheel truing,1,46,0%,46.00,Card,Returned,n/a,"Asked for a quote first, then said yes"
+T-1225,"Feb 28, 2025",2025-03-03,Hassan Castell,hassan.castell@example.com,Station,Brake adjustment,0.75,46,10%,31.05,Cash,Returned,5,"Bike left without a lock, stored inside"
+T-1226,09/08/2025,2025-09-15,Pablo Kessler,pablo.kessler@example.com,Station,Full service,2,46,0%,92.00,Card,Returned,5,Second visit this year
+T-1227,2025-03-11,2025-03-18,Leo Prado,leo.prado@example.net,station,Brake adjustment,1.25,46,0%,57.50,Cash,Returned,,Noise when pedalling uphill
+T-1228,08/27/2025,2025-09-05,Pablo Moreau,pablo.moreau@example.net,Old Town,Full service,2.75,48,0%,132.00,Cash,Returned,,"Bike left without a lock, stored inside"
+T-1229,2025-02-28,,Leo Moreau,leo.moreau@example.com,STATION,Gear tuning,1.75,46,0%,80.50,Transfer,In repair,,Noise when pedalling uphill
+T-1230,08/19/2025,2025-08-28,Farid Prado,farid.prado@example.com,Station,Puncture repair,0.5,46,0%,23.00,Transfer,Returned,3,Wants the old parts back
+T-1231,2025-03-05,2025-03-09,Kira Lund,kira.lund@example.org,Old Town,Full service,3,48,0%,144.00,Cash,Returned,4,"Asked for a quote first, then said yes"
+T-1437,2025-03-25,2025-03-31,Carla Kessler,carla.kessler@example.org,Old Town,Puncture repair,0.75,48,0%,36.00,Transfer,Returned,2,Second visit this year
+T-1233,2025-10-14,2025-10-23,Alma Faro,alma.faro@example.com,Old Town,Full service,2,48,0%,96.00,Card,Returned,4,
+T-1234,2025-03-02,2025-03-04,Nils Reyes,,Riverside,Brake adjustment,1.5,44,0%,66.00,Transfer,Returned,2,Wants the old parts back
+T-1235,1754827200,2025-08-13,Rosa Ibarra,rosa.ibarra@example.org,Station,Wheel truing,2,46,0%,92.00,Cash,Returned,2,
+T-1236,2025-04-13,2025-04-21,Jonas Kessler,jonas.kessler@example.net,Riverside,Brake adjustment,1.25,44,0%,55.00,Transfer,Returned,5,
+T-1237,2025-01-13,2025-01-18,Marta Quist,marta.quist@example.net,old town,Full service,2.5,48,10%,108.00,Card,Returned,,Second visit this year
+T-1238,2025-07-15,2025-07-19,Alma Arden,alma.arden@example.com,Old Town,Brake adjustment,1.25,48,0%,60.00,Transfer,Returned,,Wants the old parts back
+T-1239,13-05-2025,2025-05-16,Olga Kessler,olga.kessler@example.com,OLD TOWN,Puncture repair,1,48,0%,48.00,Transfer,Returned,,Wants the old parts back
+T-1240,2025-01-28,2025-01-30,Greta Ekholm,,Station,Full service,2,46,0%,92.00,Cash,Returned,5,
+T-1241,"Jun 16, 2025",2025-06-23,Quinn Ibarra,quinn.ibarra@example.org,Station,Puncture repair,0.5,46,0%,23.00,TRANSFER,Returned,3,
+T-1242,07/09/2025,2025-07-17,Greta Arden,greta.arden@example.com,Old Town,Gear tuning,2,48,0%,96.00,Transfer,Returned,5,Wants the old parts back
+T-1243,2025-01-04,2025-01-06,Pablo Jansen,pablo.jansen@example.com,Riverside,Brake adjustment,1.5,44,20%,52.80,Card,Returned,3,Noise when pedalling uphill
+T-1244,2025-03-20,,Sami Kessler,sami.kessler@example.net,Old Town,Gear tuning,2,48,0%,96.00,CARD,In repair,,
+T-1245,2025-03-16,2025-03-10,Bruno Castell,bruno.castell@example.org,Old Town,Full service,2.5,48,15%,102.00,Card,Returned,4,
+T-1246,2025-09-17,2025-09-23,Jonas Nyberg,jonas.nyberg@example.com,Old Town,Wheel truing,2,48,10%,86.40,Cash,Returned,4,
+T-1247,2025-01-05,2025-01-10,Carla Ibarra,carla.ibarra@example.com,Riverside,Wheel truing,2.25,44,0%,99.00,Transfer,Returned,2,Second visit this year
+T-1248,2025-05-18,2025-05-20,Dario Arden,dario.arden@example.net,Station,Puncture repair,0.75,46,10%,31.05,Card,Returned,5,"Bike left without a lock, stored inside"
+T-1249,"May 19, 2025",2025-05-26,Dario Arden,dario.arden@example.net,Station,Gear tuning,1.75,46,10%,72.45,Transfer,Returned,5,
+T-1250,10/28/2025,2025-11-04,Leo Ekholm,leo.ekholm@example.org,Riverside,Wheel truing,1.25,44,10%,49.50,card,Returned,,
+T-1251,2025-09-27,2025-10-05,Dario Castell,dario.castell@example.org,Station,Full service,2,46,0%,92.00,Transfer,Returned,3,"Bike left without a lock, stored inside"
+T-1252,24-07-2025,2025-08-01,Leo Faro,leo.faro@example.com,Old Town,Puncture repair,0.75,48,0%,36.00,Cash,Returned,2,Prefers a call in the morning
+T-1253,03/05/2025,2025-03-07,Carla Vidal,,Old Town,Full service,2.25,48,0%,108.00,Cash,Returned,,Wants the old parts back
+T-1446,01/12/2025,2025-01-15,Nils Jansen,nils.jansen@example.org,Station,Puncture repair,0.75,46,0%,34.50,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1254,2025-08-26,2025-09-01,Olga Stone,olga.stone@example.org,Station,Brake adjustment,1.5,46,15%,58.65,card,Returned,4,Prefers a call in the morning
+T-1255,2025-01-03,2025-01-10,Rosa Dorn,rosa.dorn@example.com,Station,Puncture repair,0.75,46,0%,34.50,Transfer,Returned,2,
+T-1256,2025-04-19,2025-04-23,Quinn Castell,quinn.castell@example.net,Old Town,Gear tuning,1,48,0%,48.00,Transfer,Returned,5,"Asked for a quote first, then said yes"
+T-1257,03-07-2025,2025-07-09,Alma Arden,alma.arden@example.com,Old Town,Full service,2.75,48,0%,132.00,Card,Returned,4,Second visit this year
+T-1258,2025-07-18,2025-07-25,Elsa Lund,elsa.lund@example.com,Station,Wheel truing,2.25,46,0%,103.50,Cash,Returned,2,"Bike left without a lock, stored inside"
+T-1259,24-03-2025,,Hassan Dorn,hassan.dorn@example.com,Old Town,Gear tuning,1.25,48,15%,60.00,Card,Waiting for parts,,"Bike left without a lock, stored inside"
+T-1260,"May 07, 2025",2025-05-14,Olga Stone,olga.stone@example.org,Old Town,Puncture repair,0.5,48,0%,24.00,Cash,Returned,3,Prefers a call in the morning
+T-1261,2025-01-13,2025-01-21,Pablo Stone,pablo.stone@example.org,Riverside,Gear tuning,1.25,44,0%,55.00,Cash,Returned,3,Wants the old parts back
+T-1262,2025-05-22,2025-05-29,Alma Lund,alma.lund@example.net,Riverside,Full service,2.5,44,15%,93.50,Cash,Returned,4,Second visit this year
+T-1263,2025-10-18,2025-10-26,Marta Okoro,marta.okoro@example.org,Old Town,Gear tuning,1.75,48,20%,84.00,Cash,Returned,,Second visit this year
+T-1264,"Sep 02, 2025",2025-09-10,Olga Holt,olga.holt@example.org,Old Town,Puncture repair,0.75,48,0%,36.00,Transfer,Returned,5,Second visit this year
+T-1265,2025-04-15,2025-04-22,Nils Vidal,nils.vidal@example.org,Riverside,Gear tuning,1.25,44,0%,55.00,card,Returned,5,"Bike left without a lock, stored inside"
+T-1266,2025-05-29,2025-06-04,Kira Dorn,kira.dorn@example.org,Station,Brake adjustment,1,46,0%,46.00,Card,Returned,2,Front tube replaced
+T-1267,1737892800,2025-01-31,Jonas Grange,jonas.grange@example.net,Riverside,Brake adjustment,1.25,44,20%,44.00,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1268,1751803200,2025-07-15,Farid Faro,farid.faro@example.org,Station,Puncture repair,0.75,46,0%,34.50,Cash,Returned,3,
+T-1269,09/07/2025,2025-09-13,Greta Ekholm,greta.ekholm@example.org,Old Town,Full service,3,48,0%,144.00,Card,Returned,n/a,"Asked for a quote first, then said yes"
+T-1270,2025-04-04,2025-04-11,Bruno Nyberg,bruno.nyberg@example.com,Station,Gear tuning,1,46,10%,41.40,Cash,Returned,2,Noise when pedalling uphill
+T-1271,2025-02-22,2025-03-01,Irene Okoro,irene.okoro@example.net,Riverside,Puncture repair,0.5,44,15%,18.70,Cash,Returned,3,"Asked for a quote first, then said yes"
+T-1272,03/04/2025,2025-03-10,Irene Moreau,irene.moreau@example.com,Old Town,Full service,2,48,0%,96.00,Transfer,Returned,2,"Bike left without a lock, stored inside"
+T-1273,"Aug 09, 2025",2025-08-14,Leo Arden,leo.arden@example.com,Riverside,Brake adjustment,1.25,44,0%,55.00,Transfer,Returned,5,Second visit this year
+T-1274,2025-10-10,2025-10-18,Quinn Moreau,quinn.moreau@example.org,Station,Full service,2.25,46,0%,103.50,Card,Returned,,Noise when pedalling uphill
+T-1275,08/25/2025,2025-09-03,Jonas Dorn,jonas.dorn@example.net,Old Town,Full service,2.75,48,0%,132.00,Card,Returned,,Front tube replaced
+T-1276,09/24/2025,2025-09-25,Leo Lund,leo.lund@example.net,Old Town,Puncture repair,1,48,0%,48.00,Card,Returned,5,
+T-1277,"Sep 19, 2025",2025-09-27,Leo Vidal,leo.vidal@example.net,old town,Puncture repair,0.75,48,0%,36.00,Transfer,Returned,3,
+T-1278,08/30/2025,2025-09-02,Jonas Stone,jonas.stone@example.net,Riverside,Gear tuning,1.75,44,20%,61.60,Transfer,Returned,3,"Bike left without a lock, stored inside"
+T-1279,10/19/2025,2025-10-28,Dario Vidal,dario.vidal@example.org,Station,Full service,3,46,0%,138.00,Cash,Returned,,Noise when pedalling uphill
+T-1280,28-05-2025,2025-06-06,Sami Dorn,sami.dorn@example.net,Old Town,Gear tuning,1.5,48,10%,72.00,Transfer,Returned,3,"Asked for a quote first, then said yes"
+T-1281,"May 23, 2025",,Farid Grange,farid.grange@example.com,Old Town,Puncture repair,0.5,48,0%,24.00,Card,Waiting for parts,,Front tube replaced
+T-1282,2025-05-20,2025-05-28,Greta Reyes,greta.reyes@example.com,Riverside,Brake adjustment,0.75,44,15%,28.05,Transfer,Returned,2,Prefers a call in the morning
+T-1283,10/01/2025,2025-10-02,Farid Faro,farid.faro@example.org,Old Town,Puncture repair,0.75,48,0%,36.00,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1284,1736251200,2025-01-11,Greta Bloom,greta.bloom@example.org,Riverside,Wheel truing,2.25,44,10%,89.10,Card,Returned,,"Bike left without a lock, stored inside"
+T-1285,07/15/2025,2025-07-23,Elsa Stone,elsa.stone@example.org,Old Town,Gear tuning,2,48,20%,96.00,Cash,Returned,2,Wants the old parts back
+T-1286,2025-08-02,2025-08-06,Greta Prado,greta.prado@example.com,Old Town,Brake adjustment,1.5,48,10%,64.80,Card,Returned,3,
+T-1287,"Jul 15, 2025",2025-07-19,Olga Ibarra,olga.ibarra@example.org,Riverside,Wheel truing,2.25,44,0%,99.00,Transfer,Returned,3,Second visit this year
+T-1442,2025-11-26,2025-11-28,Olga Bloom,olga.bloom@example.net,Old Town,Gear tuning,2,48,0%,96.00,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1288,2025-01-12,2025-01-18,Tessa Prado,tessa.prado@example.org,Station,Brake adjustment,1.25,46,0%,57.50,Transfer,Returned,4,Second visit this year
+T-1289,2025-11-20,2025-11-23,Dario Ibarra,dario.ibarra@example.org,Riverside,Puncture repair,1,44,0%,44.00,Card,Returned,4,"Bike left without a lock, stored inside"
+T-1290,2025-05-10,2025-05-17,Tessa Moreau,tessa.moreau@example.org,Old Town,Gear tuning,1,48,10%,48.00,Cash,Returned,4,Wants the old parts back
+T-1291,2025-04-28,2025-05-06,Kira Kessler,kira.kessler@example.com,Riverside,Puncture repair,1,44,0%,44.00,Transfer,Returned,,Second visit this year
+T-1292,02-05-2025,2025-05-05,Sami Grange,sami.grange@example.org,Station,Wheel truing,1.75,46,0%,80.50,Cash,Returned,,Prefers a call in the morning
+T-1293,2025-03-04,2025-02-22,Pablo Lund,pablo.lund@example.com,Old Town,Wheel truing,2.25,48,0%,108.00,Card,Returned,,Noise when pedalling uphill
+T-1294,2025-11-22,2025-11-25,Rosa Kessler,rosa.kessler@example.net,Station,Gear tuning,1,46,0%,46.00,Transfer,Returned,4,Second visit this year
+T-1295,2025-02-11,2025-02-19,Farid Grange,farid.grange@example.com,Riverside,Gear tuning,1,44,0%,44.00,transfer,Returned,4,Second visit this year
+T-1296,2025-11-29,,Leo Ibarra,leo.ibarra@example.net,Riverside,Full service,3,44,15%,112.20,Cash,Waiting for parts,,Prefers a call in the morning
+T-1297,14-09-2025,2025-09-17,Olga Ekholm,olga.ekholm@example.com,Station,Gear tuning,1,46,10%,41.40,CARD,Returned,5,"Bike left without a lock, stored inside"
+T-1298,2025-02-02,2025-02-07,Pablo Arden,pablo.arden@example.com,Riverside,Full service,3,44,0%,132.00,Cash,Returned,5,Noise when pedalling uphill
+T-1299,1761393600,2025-10-29,Kira Bloom,kira.bloom@example.com,Old Town,Brake adjustment,1.5,48,0%,72.00,Card,Returned,3,Noise when pedalling uphill
+T-1300,"Dec 02, 2025",2025-12-07,Farid Castell,farid.castell@example.org,OLD TOWN,Puncture repair,0.5,48,0%,24.00,Cash,Returned,,Prefers a call in the morning
+T-1301,1753272000,2025-08-01,Greta Castell,greta.castell@example.com,Old Town,Brake adjustment,1.5,48,0%,72.00,Cash,Returned,5,Prefers a call in the morning
+T-1302,2025-01-13,2025-01-22,Greta Reyes,greta.reyes@example.com,Riverside,Brake adjustment,1.25,44,0%,55.00,Cash,Returned,5,Prefers a call in the morning
+T-1303,07/10/2025,2025-07-19,Rosa Ekholm,rosa.ekholm@example.org,Riverside,Puncture repair,0.5,44,10%,19.80,Cash,Returned,3,Front tube replaced
+T-1304,20-07-2025,2025-07-22,Farid Vidal,farid.vidal@example.org,Old Town,Wheel truing,1.25,48,0%,60.00,cash,Returned,5,"Bike left without a lock, stored inside"
+T-1305,2025-06-28,,Kira Quist,kira.quist@example.net,Station,Gear tuning,1.75,46,0%,80.50,Transfer,Waiting for parts,,Prefers a call in the morning
+T-1306,1756468800,2025-09-05,Leo Nyberg,leo.nyberg@example.org,Station,Full service,2.25,46,0%,103.50,Card,Returned,,"Bike left without a lock, stored inside"
+T-1503,2025-06-22,,Rosa Ibarra,rosa.ibarra@example.net,Old Town,Gear tuning,1,48,0%,48.00,Card,In repair,,Noise when pedalling uphill
+T-1307,10/29/2025,2025-11-04,Bruno Grange,bruno.grange@example.net,Old Town,Puncture repair,1,48,0%,48.00,Cash,Returned,,
+T-1308,05/04/2025,2025-05-07,Carla Bloom,carla.bloom@example.org,Old Town,Wheel truing,1,48,0%,48.00,Transfer,Returned,,"Bike left without a lock, stored inside"
+T-1309,2025-02-16,,Sami Quist,sami.quist@example.net,Old Town,Brake adjustment,1,48,20%,38.40,Cash,In repair,,
+T-1310,2025-04-17,2025-04-19,Pablo Prado,pablo.prado@example.net,Riverside,Brake adjustment,1,44,0%,44.00,Transfer,Returned,,Front tube replaced
+T-1311,2025-05-05,2025-05-13,Dario Castell,dario.castell@example.net,Station,Wheel truing,1.75,46,0%,80.50,Cash,Returned,n/a,Noise when pedalling uphill
+T-1312,2025-03-21,2025-03-27,Leo Prado,leo.prado@example.net,Old Town,Full service,2.25,48,0%,108.00,Cash,Returned,5,
+T-1313,2025-08-23,,Pablo Kessler,pablo.kessler@example.net,Station,Puncture repair,1,46,15%,39.10,Card,Waiting for parts,,Noise when pedalling uphill
+T-1314,14-07-2025,2025-07-19,Leo Lund,leo.lund@example.net,Old Town,Gear tuning,1,48,20%,38.40,Cash,Returned,4,
+T-1136,2025-10-09,2025-10-15,Elsa Jansen,elsa.jansen@example.org,Riverside,Brake adjustment,1,44,0%,44.00,Cash,Returned,3,Prefers a call in the morning
+T-1315,2025-07-07,2025-07-12,Farid Nyberg,farid.nyberg@example.com,Station,Wheel truing,1.75,46,0%,80.50,Cash,Returned,,"Bike left without a lock, stored inside"
+T-1316,2025-10-31,,Leo Moreau,leo.moreau@example.org,Station,Full service,2.75,46,0%,126.50,Transfer,In repair,,Prefers a call in the morning
+T-1317,2025-11-22,2025-12-01,Dario Bloom,dario.bloom@example.org,Riverside,Wheel truing,2.25,44,0%,99.00,cash,Returned,5,Noise when pedalling uphill
+T-1560,2025-02-05,2025-02-11,Marta Quist,marta.quist@example.net,Old Town,Full service,2.25,48,0%,108.00,Transfer,Returned,5,Wants the old parts back
+T-1319,2025-10-16,2025-10-20,Alma Vidal,alma.vidal@example.net,Station,Wheel truing,2.25,46,0%,103.50,Cash,Returned,5,Prefers a call in the morning
+T-1320,17-03-2025,2025-03-21,Hassan Quist,hassan.quist@example.com,Station,Brake adjustment,0.75,46,0%,34.50,Cash,Returned,2,Second visit this year
+T-1321,"Jan 08, 2025",,Dario Jansen,dario.jansen@example.net,Station,Full service,2.5,46,0%,115.00,Cash,Waiting for parts,,Wants the old parts back
+T-1322,2025-08-26,2025-09-02,Alma Ibarra,alma.ibarra@example.net,Station,Full service,2.75,46,0%,126.50,Card,Returned,5,Wants the old parts back
+T-1323,1746964800,2025-05-12,Alma Holt,alma.holt@example.net,Old Town,Wheel truing,1.75,48,0%,84.00,Card,Returned,2,"Bike left without a lock, stored inside"
+T-1324,04-04-2025,,Nils Ibarra,nils.ibarra@example.com,Station,Full service,2.5,46,0%,115.00,cash,In repair,,Second visit this year
+T-1325,02/07/2025,2025-02-10,Greta Okoro,greta.okoro@example.com,Riverside,Gear tuning,2,44,0%,88.00,Card,Returned,5,Front tube replaced
+T-1326,"Sep 27, 2025",2025-10-01,Pablo Faro,pablo.faro@example.net,Riverside,Wheel truing,1.25,44,0%,55.00,Cash,Returned,n/a,Second visit this year
+T-1327,2025-09-10,,Dario Grange,dario.grange@example.org,Riverside,Full service,2.5,44,0%,110.00,Transfer,Waiting for parts,,Noise when pedalling uphill
+T-1328,2025-07-30,2025-08-06,Hassan Grange,hassan.grange@example.com,Station,Full service,2.5,46,10%,103.50,Transfer,Returned,4,Second visit this year
+T-1329,18-02-2025,2025-02-24,Quinn Stone,quinn.stone@example.net,Riverside,Gear tuning,1.25,44,20%,55.00,Card,Returned,3,Noise when pedalling uphill
+T-1330,2025-05-01,2025-05-02,Kira Arden,kira.arden@example.com,Riverside,Brake adjustment,0.75,44,0%,33.00,card,Returned,3,Second visit this year
+T-1331,05/24/2025,,Farid Faro,farid.faro@example.org,Station,Brake adjustment,1,46,20%,46.00,Cash,Waiting for parts,,Second visit this year
+T-1332,1740398400,2025-02-27,Bruno Stone,bruno.stone@example.com,Riverside,Brake adjustment,1.25,44,0%,55.00,Transfer,Returned,4,
+T-1333,2025-08-24,2025-08-26,Tessa Faro,tessa.faro@example.net,Station,Gear tuning,1.75,46,0%,80.50,Cash,Returned,5,"Asked for a quote first, then said yes"
+T-1334,2025-08-06,2025-08-13,Tessa Faro,tessa.faro@example.net,Station,Gear tuning,1,46,0%,46.00,Transfer,Returned,3,
+T-1335,11/19/2025,2025-11-21,Farid Vidal,farid.vidal@example.net,Old Town,Puncture repair,1,48,0%,48.00,Card,Returned,3,"Asked for a quote first, then said yes"
+T-1336,"Jan 26, 2025",2025-02-02,Hassan Vidal,hassan.vidal@example.org,Station,Wheel truing,2.25,46,0%,103.50,Card,Returned,3,Noise when pedalling uphill
+T-1337,2025-10-31,2025-11-05,Leo Quist,leo.quist@example.net,Old Town,Puncture repair,0.75,48,15%,30.60,Transfer,Returned,5,"Bike left without a lock, stored inside"
+T-1338,2025-11-05,2025-11-06,Olga Faro,,Station,Full service,3,46,0%,138.00,Cash,Returned,2,Wants the old parts back
+T-1339,2025-02-12,2025-02-21,Alma Faro,alma.faro@example.com,Old Town,Puncture repair,0.75,48,15%,30.60,Cash,Returned,4,Prefers a call in the morning
+T-1340,2025-10-06,2025-10-11,Bruno Holt,bruno.holt@example.com,Old Town,Puncture repair,1,48,0%,48.00,Cash,Returned,3,Wants the old parts back
+T-1341,2025-11-11,2025-11-20,Tessa Holt,tessa.holt@example.net,Riverside,Gear tuning,1.5,44,20%,66.00,Transfer,Returned,3,Prefers a call in the morning
+T-1342,03-05-2025,2025-05-04,Olga Prado,olga.prado@example.com,Station,Puncture repair,0.75,46,0%,34.50,Card,Returned,n/a,Front tube replaced
+T-1343,2025-01-26,2025-01-31,Nils Okoro,nils.okoro@example.com,Old Town,Wheel truing,1,48,0%,48.00,Card,Returned,4,Wants the old parts back
+T-1344,1750507200,2025-06-25,Bruno Dorn,bruno.dorn@example.net,Station,Wheel truing,1.25,46,0%,57.50,Cash,Returned,3,Noise when pedalling uphill
+T-1345,2025-11-08,2025-11-14,Dario Ekholm,dario.ekholm@example.org,Station,Brake adjustment,1.5,46,10%,62.10,Cash,Returned,3,Front tube replaced
+T-1346,2025-03-18,,Irene Prado,irene.prado@example.net,riverside,Full service,2.5,44,0%,110.00,Cash,Waiting for parts,,
+T-1347,2025-03-07,2025-03-14,Nils Quist,nils.quist@example.com,Old Town,Full service,2.5,48,0%,120.00,Card,Returned,3,Wants the old parts back
+T-1348,2025-03-12,2025-03-16,Bruno Reyes,bruno.reyes@example.com,Station,Full service,2.5,46,0%,115.00,transfer,Returned,5,Noise when pedalling uphill
+T-1349,2025-05-31,2025-06-02,Kira Ekholm,kira.ekholm@example.net,Old Town,Puncture repair,0.5,48,0%,24.00,Card,Returned,,Prefers a call in the morning
+T-1350,2025-01-13,2025-01-21,Alma Quist,alma.quist@example.net,Old Town,Full service,2.75,48,0%,132.00,Card,Returned,4,
+T-1351,2025-01-27,2025-02-04,Leo Kessler,leo.kessler@example.org,Riverside,Brake adjustment,1,44,0%,44.00,Card,Returned,4,Noise when pedalling uphill
+T-1352,05/22/2025,2025-05-27,Kira Quist,kira.quist@example.net,Station,Gear tuning,1.25,46,0%,57.50,Cash,Returned,4,"Bike left without a lock, stored inside"
+T-1353,2025-10-05,2025-10-09,Pablo Quist,pablo.quist@example.com,Riverside,Wheel truing,2.25,44,0%,99.00,Cash,Returned,5,Front tube replaced
+T-1354,1752580800,2025-07-23,Leo Kessler,leo.kessler@example.org,Riverside,Brake adjustment,1.25,44,20%,44.00,Transfer,Returned,3,Noise when pedalling uphill
+T-1355,2025-09-19,2025-09-23,Olga Dorn,olga.dorn@example.net,Old Town,Wheel truing,2,48,15%,96.00,Transfer,Returned,3,Noise when pedalling uphill
+T-1356,1753704000,2025-08-02,Elsa Moreau,elsa.moreau@example.org,Old Town,Brake adjustment,1,48,0%,48.00,Card,Returned,4,Wants the old parts back
+T-1357,2025-09-20,2025-09-22,Greta Dorn,greta.dorn@example.net,Old Town,Gear tuning,2,48,0%,96.00,Cash,Returned,2,Front tube replaced
+T-1358,2025-10-14,2025-10-19,Jonas Stone,jonas.stone@example.com,Riverside,Gear tuning,1.5,44,0%,66.00,Cash,Returned,,Prefers a call in the morning
+T-1359,2025-11-10,2025-11-15,Alma Arden,,Riverside,Brake adjustment,1.25,44,0%,55.00,Cash,Returned,2,Wants the old parts back
+T-1360,01/09/2025,2025-01-10,Irene Vidal,irene.vidal@example.net,Old Town,Brake adjustment,1,48,0%,48.00,Card,Returned,5,Second visit this year
+T-1361,08-08-2025,2025-08-17,Bruno Stone,bruno.stone@example.net,Station,Brake adjustment,0.75,46,0%,34.50,Cash,Returned,5,"Asked for a quote first, then said yes"
+T-1362,2025-05-09,2025-05-10,Bruno Prado,bruno.prado@example.org,Riverside,Brake adjustment,1,44,20%,44.00,Card,Returned,4,Noise when pedalling uphill
+T-1363,2025-01-23,2025-01-30,Quinn Arden,,Station,Brake adjustment,1,46,0%,46.00,Card,Returned,5,Prefers a call in the morning
+T-1364,12-06-2025,2025-06-19,Quinn Arden,quinn.arden@example.net,station,Brake adjustment,1,46,0%,46.00,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1365,"Sep 25, 2025",2025-09-26,Alma Quist,alma.quist@example.com,Riverside,Gear tuning,1,44,0%,44.00,Card,Returned,4,
+T-1366,2025-04-08,2025-04-13,Kira Okoro,kira.okoro@example.com,Station,Gear tuning,2,46,0%,92.00,Transfer,Returned,3,
+T-1367,2025-03-10,,Jonas Dorn,jonas.dorn@example.org,Riverside,Puncture repair,0.75,44,0%,33.00,Cash,Waiting for parts,,
+T-1368,04-10-2025,2025-10-13,Pablo Lund,pablo.lund@example.org,Station,Gear tuning,1.75,46,15%,68.42,CASH,Returned,5,Second visit this year
+T-1369,2025-01-08,2025-01-16,Olga Arden,olga.arden@example.net,Riverside,Gear tuning,1,44,0%,44.00,Transfer,Returned,3,"Asked for a quote first, then said yes"
+T-1370,26-08-2025,2025-08-31,Elsa Faro,elsa.faro@example.net,Station,Gear tuning,1.75,46,0%,80.50,Cash,Returned,5,
+T-1371,1752667200,2025-07-25,Dario Quist,dario.quist@example.org,Station,Brake adjustment,1,46,0%,46.00,transfer,Returned,5,Front tube replaced
+T-1372,05/13/2025,2025-05-17,Sami Grange,sami.grange@example.org,Old Town,Full service,2,48,0%,96.00,Cash,Returned,3,Noise when pedalling uphill
+T-1373,1757937600,2025-09-18,Bruno Grange,bruno.grange@example.org,Station,Puncture repair,1,46,20%,36.80,Cash,Returned,,Prefers a call in the morning
+T-1374,2025-04-07,,Leo Arden,,Riverside,Gear tuning,1,44,0%,44.00,Cash,Waiting for parts,,Front tube replaced
+T-1375,2025-05-14,2025-05-21,Rosa Nyberg,rosa.nyberg@example.com,station,Puncture repair,0.5,46,0%,23.00,Transfer,Returned,,"Asked for a quote first, then said yes"
+T-1376,11-06-2025,2025-06-12,Kira Bloom,kira.bloom@example.org,Station,Puncture repair,0.5,46,0%,23.00,Cash,Returned,5,
+T-1377,2025-08-02,2025-08-05,Bruno Quist,bruno.quist@example.net,STATION,Wheel truing,2.25,46,0%,103.50,Transfer,Returned,5,Wants the old parts back
+T-1378,"Oct 12, 2025",2025-10-17,Kira Reyes,kira.reyes@example.net,Old Town,Gear tuning,1,48,0%,48.00,Transfer,Returned,5,"Asked for a quote first, then said yes"
+T-1379,11/14/2025,2025-11-23,Dario Nyberg,dario.nyberg@example.com,Station,Gear tuning,1,46,0%,46.00,Card,Returned,3,
+T-1380,1751457600,2025-07-09,Bruno Dorn,bruno.dorn@example.com,Riverside,Full service,2.5,44,0%,110.00,Card,Returned,n/a,"Asked for a quote first, then said yes"
+T-1381,2025-05-25,2025-06-01,Irene Nyberg,irene.nyberg@example.org,Station,Brake adjustment,1.5,46,20%,55.20,Cash,Returned,2,Second visit this year
+T-1382,2025-01-07,2025-01-12,Leo Vidal,leo.vidal@example.net,Old Town,Gear tuning,1,48,15%,40.80,Cash,Returned,,Front tube replaced
+T-1383,2025-10-04,2025-09-22,Alma Ibarra,alma.ibarra@example.com,Station,Full service,2,46,0%,92.00,Card,Returned,5,Front tube replaced
+T-1384,2025-03-05,2025-03-14,Pablo Bloom,pablo.bloom@example.net,Old Town,Brake adjustment,1.25,48,0%,60.00,Card,Returned,3,
+T-1385,2025-05-27,2025-06-02,Quinn Arden,quinn.arden@example.com,Old Town,Brake adjustment,0.75,48,10%,32.40,CARD,Returned,5,"Bike left without a lock, stored inside"
+T-1386,2025-07-26,2025-08-04,Elsa Grange,elsa.grange@example.org,Old Town,Gear tuning,1.5,48,0%,72.00,Card,Returned,5,Front tube replaced
+T-1387,16-01-2025,2025-01-18,Farid Castell,farid.castell@example.com,Riverside,Gear tuning,1.25,44,0%,55.00,CASH,Returned,4,
+T-1388,2025-12-04,2025-12-12,Olga Grange,olga.grange@example.org,Old Town,Full service,2.5,48,0%,120.00,Card,Returned,,Second visit this year
+T-1389,2025-12-05,2025-12-09,Quinn Ibarra,quinn.ibarra@example.net,Station,Brake adjustment,1.5,46,15%,58.65,Transfer,Returned,3,Front tube replaced
+T-1390,2025-01-16,2025-01-24,Bruno Ekholm,bruno.ekholm@example.net,OLD TOWN,Wheel truing,1.5,48,0%,72.00,Cash,Returned,3,
+T-1391,2025-03-13,,Elsa Bloom,elsa.bloom@example.org,Riverside,Gear tuning,1.5,44,20%,52.80,Card,Waiting for parts,,Prefers a call in the morning
+T-1392,2025-02-07,2025-02-15,Greta Faro,greta.faro@example.org,Station,Brake adjustment,0.75,46,0%,34.50,Cash,Returned,4,Noise when pedalling uphill
+T-1393,03/25/2025,2025-03-30,Jonas Stone,jonas.stone@example.com,Riverside,Puncture repair,0.75,44,0%,33.00,Cash,Returned,5,Front tube replaced
+T-1394,22-04-2025,2025-04-25,Pablo Faro,pablo.faro@example.net,OLD TOWN,Full service,2.5,48,0%,120.00,Transfer,Returned,3,Wants the old parts back
+T-1395,2025-04-10,,Sami Moreau,sami.moreau@example.net,Old Town,Brake adjustment,1.25,48,0%,60.00,Cash,Waiting for parts,,Front tube replaced
+T-1396,2025-09-17,2025-09-19,Rosa Moreau,rosa.moreau@example.com,Station,Wheel truing,1.75,46,0%,80.50,Cash,Returned,5,Wants the old parts back
+T-1397,08/21/2025,2025-08-30,Elsa Prado,elsa.prado@example.net,Old Town,Brake adjustment,1.25,48,0%,60.00,Cash,Returned,,
+T-1398,23-08-2025,2025-09-01,Farid Faro,,Old Town,Gear tuning,1.5,48,0%,72.00,Cash,Returned,4,"Asked for a quote first, then said yes"
+T-1399,03/26/2025,2025-04-04,Greta Okoro,greta.okoro@example.net,Riverside,Wheel truing,1.25,44,0%,55.00,Card,Returned,4,
+T-1400,2025-10-16,2025-10-22,Leo Nyberg,leo.nyberg@example.com,Station,Gear tuning,1,46,20%,36.80,Card,Returned,2,"Bike left without a lock, stored inside"
+T-1401,05/02/2025,2025-05-09,Pablo Ibarra,pablo.ibarra@example.com,Station,Gear tuning,2,46,0%,92.00,Transfer,Returned,2,"Bike left without a lock, stored inside"
+T-1402,2025-01-10,2024-12-30,Pablo Arden,pablo.arden@example.com,Riverside,Full service,2.5,44,0%,110.00,Card,Returned,3,
+T-1403,1744804800,2025-04-22,Nils Kessler,nils.kessler@example.org,Riverside,Wheel truing,1.5,44,0%,66.00,Cash,Returned,3,"Asked for a quote first, then said yes"
+T-1404,2025-10-27,2025-11-03,Hassan Nyberg,hassan.nyberg@example.org,Riverside,Wheel truing,2.25,44,20%,79.20,Card,Returned,,Prefers a call in the morning
+T-1405,2025-08-11,,Alma Faro,alma.faro@example.org,riverside,Full service,3,44,0%,132.00,Transfer,In repair,,Front tube replaced
+T-1406,08/11/2025,2025-08-15,Kira Bloom,kira.bloom@example.org,Station,Puncture repair,0.75,46,15%,29.32,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1407,2025-04-26,,Pablo Faro,pablo.faro@example.net,RIVERSIDE,Gear tuning,1.75,44,0%,77.00,Card,In repair,,Noise when pedalling uphill
+T-1408,1737892800,2025-02-02,Greta Arden,greta.arden@example.com,Old Town,Brake adjustment,1.5,48,10%,64.80,Card,Returned,,"Bike left without a lock, stored inside"
+T-1409,03/18/2025,2025-03-22,Irene Prado,irene.prado@example.org,Station,Puncture repair,0.75,46,0%,34.50,Card,Returned,4,Wants the old parts back
+T-1410,2025-01-23,2025-01-25,Nils Reyes,nils.reyes@example.net,Old Town,Wheel truing,2,48,20%,76.80,Card,Returned,5,Second visit this year
+T-1411,"Oct 09, 2025",2025-10-10,Elsa Dorn,elsa.dorn@example.net,Riverside,Brake adjustment,1.5,44,0%,66.00,Cash,Returned,2,Noise when pedalling uphill
+T-1412,2025-03-17,2025-03-21,Jonas Faro,jonas.faro@example.net,Riverside,Puncture repair,0.5,44,15%,18.70,Card,Returned,5,"Bike left without a lock, stored inside"
+T-1413,30-04-2025,,Rosa Stone,rosa.stone@example.net,Riverside,Full service,3,44,0%,132.00,CASH,Waiting for parts,,Noise when pedalling uphill
+T-1414,2025-10-19,2025-10-26,Sami Quist,sami.quist@example.org,Riverside,Brake adjustment,0.75,44,0%,33.00,Transfer,Returned,3,"Asked for a quote first, then said yes"
+T-1415,2025-03-17,2025-03-21,Hassan Okoro,hassan.okoro@example.com,Riverside,Brake adjustment,0.75,44,0%,33.00,Transfer,Returned,n/a,Prefers a call in the morning
+T-1416,08/01/2025,,Bruno Faro,bruno.faro@example.net,Old Town,Brake adjustment,1,48,0%,48.00,Card,Waiting for parts,,Second visit this year
+T-1417,2025-02-27,2025-03-02,Leo Holt,leo.holt@example.com,Old Town,Full service,3,48,0%,144.00,Card,Returned,n/a,
+T-1418,"Sep 20, 2025",2025-09-25,Farid Faro,farid.faro@example.net,OLD TOWN,Gear tuning,1.75,48,0%,84.00,Transfer,Returned,2,Noise when pedalling uphill
+T-1419,2025-03-15,,Farid Lund,farid.lund@example.com,STATION,Puncture repair,1,46,0%,46.00,Cash,Waiting for parts,,Front tube replaced
+T-1420,20-05-2025,,Greta Moreau,,Old Town,Puncture repair,0.5,48,0%,24.00,Transfer,In repair,,Second visit this year
+T-1421,2025-09-12,2025-09-19,Elsa Okoro,elsa.okoro@example.org,Old Town,Gear tuning,1.5,48,0%,72.00,Transfer,Returned,5,"Asked for a quote first, then said yes"
+T-1422,1750161600,2025-06-18,Carla Arden,carla.arden@example.com,Station,Wheel truing,1.75,46,20%,80.50,Cash,Returned,3,"Asked for a quote first, then said yes"
+T-1423,2025-04-04,,Tessa Grange,tessa.grange@example.net,Station,Full service,2.75,46,0%,126.50,Transfer,In repair,,
+T-1424,2025-08-28,2025-09-02,Hassan Stone,hassan.stone@example.org,Station,Full service,3,46,0%,138.00,Cash,Returned,2,
+T-1425,01/10/2025,2025-01-15,Farid Vidal,farid.vidal@example.com,Old Town,Brake adjustment,1.5,48,10%,64.80,Transfer,Returned,5,
+T-1426,10/24/2025,,Greta Holt,greta.holt@example.org,Riverside,Puncture repair,0.5,44,0%,22.00,Card,Waiting for parts,,Prefers a call in the morning
+T-1427,2025-03-13,2025-03-22,Sami Faro,sami.faro@example.com,OLD TOWN,Full service,2.5,48,10%,108.00,Cash,Returned,5,Noise when pedalling uphill
+T-1428,1743595200,2025-04-11,Irene Reyes,irene.reyes@example.org,Old Town,Full service,2.25,48,10%,97.20,Cash,Returned,4,
+T-1429,06/01/2025,2025-06-07,Pablo Jansen,pablo.jansen@example.com,Station,Brake adjustment,1,46,15%,39.10,Transfer,Returned,2,
+T-1430,01/11/2025,2025-01-17,Pablo Ibarra,,Old Town,Puncture repair,1,48,0%,48.00,Cash,Returned,4,
+T-1431,"Jan 17, 2025",2025-01-18,Alma Stone,alma.stone@example.com,Old Town,Puncture repair,1,48,0%,48.00,Cash,Returned,3,Prefers a call in the morning
+T-1432,2025-01-25,2025-01-29,Jonas Ekholm,jonas.ekholm@example.org,Old Town,Full service,2,48,0%,96.00,Card,Returned,3,
+T-1433,2025-08-12,2025-08-16,Bruno Stone,bruno.stone@example.com,Riverside,Gear tuning,1,44,0%,44.00,Transfer,Returned,4,Noise when pedalling uphill
+T-1434,2025-02-17,2025-02-23,Jonas Arden,jonas.arden@example.com,Old Town,Puncture repair,1,48,0%,48.00,Transfer,Returned,5,
+T-1435,2025-12-04,2025-12-08,Irene Nyberg,irene.nyberg@example.com,Old Town,Wheel truing,2,48,0%,96.00,Card,Returned,3,
+T-1436,1759147200,2025-10-05,Carla Prado,carla.prado@example.net,Riverside,Gear tuning,1.25,44,10%,49.50,Transfer,Returned,5,Wants the old parts back
+T-1437,2025-05-22,2025-05-30,Irene Castell,irene.castell@example.com,Old Town,Brake adjustment,1.5,48,20%,57.60,Transfer,Returned,5,Second visit this year
+T-1438,"Jan 02, 2025",2025-01-06,Pablo Ibarra,,Station,Wheel truing,1.75,46,0%,80.50,Transfer,Returned,5,Front tube replaced
+T-1439,2025-06-25,2025-07-02,Pablo Ekholm,pablo.ekholm@example.net,RIVERSIDE,Gear tuning,1,44,0%,44.00,Transfer,Returned,,Noise when pedalling uphill
+T-1440,1764244800,2025-12-06,Sami Faro,,Old Town,Full service,2.25,48,0%,108.00,Card,Returned,,
+T-1441,20-10-2025,2025-10-27,Kira Lund,kira.lund@example.com,Station,Brake adjustment,1.25,46,10%,57.50,Cash,Returned,3,Second visit this year
+T-1442,2025-11-26,2025-11-28,Olga Bloom,olga.bloom@example.net,Old Town,Gear tuning,2,48,0%,96.00,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1443,07/29/2025,2025-07-30,Greta Dorn,greta.dorn@example.com,Riverside,Full service,2,44,0%,88.00,Cash,Returned,,Prefers a call in the morning
+T-1444,09/28/2025,2025-09-15,Olga Moreau,olga.moreau@example.org,Old Town,Wheel truing,2.25,48,10%,97.20,Card,Returned,4,Front tube replaced
+T-1445,2025-02-11,2025-02-12,Pablo Ekholm,pablo.ekholm@example.com,Riverside,Brake adjustment,1,44,0%,44.00,card,Returned,4,Second visit this year
+T-1446,01/12/2025,2025-01-15,Nils Jansen,nils.jansen@example.org,Station,Puncture repair,0.75,46,0%,34.50,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1447,1761825600,,Alma Nyberg,alma.nyberg@example.net,Station,Wheel truing,2,46,15%,78.20,Cash,In repair,,"Asked for a quote first, then said yes"
+T-1448,2025-11-21,2025-11-30,Tessa Holt,tessa.holt@example.com,Station,Puncture repair,0.75,46,0%,34.50,Card,Returned,,"Bike left without a lock, stored inside"
+T-1449,2025-01-25,2025-01-31,Marta Jansen,marta.jansen@example.com,Riverside,Wheel truing,2,44,0%,88.00,Transfer,Returned,4,Noise when pedalling uphill
+T-1450,06/21/2025,2025-06-26,Greta Prado,greta.prado@example.org,Riverside,Puncture repair,0.5,44,20%,17.60,Transfer,Returned,,Second visit this year
+T-1451,2025-05-27,2025-05-30,Dario Jansen,dario.jansen@example.com,RIVERSIDE,Puncture repair,0.75,44,10%,29.70,Card,Returned,4,"Bike left without a lock, stored inside"
+T-1452,2025-06-30,2025-07-09,Nils Vidal,nils.vidal@example.net,Station,Puncture repair,0.5,46,0%,23.00,Transfer,Returned,5,Prefers a call in the morning
+T-1453,2025-02-24,2025-02-25,Tessa Holt,tessa.holt@example.org,old town,Gear tuning,1,48,0%,48.00,Cash,Returned,3,
+T-1454,2025-06-12,2025-06-16,Jonas Prado,jonas.prado@example.net,Old Town,Puncture repair,1,48,10%,48.00,Transfer,Returned,5,Noise when pedalling uphill
+T-1455,1740398400,2025-02-25,Kira Stone,kira.stone@example.net,station,Brake adjustment,1,46,10%,41.40,Card,Returned,5,Wants the old parts back
+T-1456,28-10-2025,,Jonas Faro,jonas.faro@example.net,Old Town,Full service,2.75,48,20%,105.60,Transfer,In repair,,
+T-1457,2025-12-04,2025-12-08,Rosa Okoro,rosa.okoro@example.com,Station,Full service,2.75,46,10%,113.85,Card,Returned,5,Wants the old parts back
+T-1458,2025-09-15,,Elsa Nyberg,elsa.nyberg@example.org,Station,Gear tuning,120,46,0%,92.00,Transfer,Waiting for parts,,Front tube replaced
+T-1459,"Oct 24, 2025",2025-11-01,Tessa Quist,tessa.quist@example.org,Station,Gear tuning,1.75,46,0%,80.50,CARD,Returned,3,Wants the old parts back
+T-1460,2025-09-03,,Alma Ibarra,alma.ibarra@example.org,Station,Gear tuning,1.5,46,20%,69.00,Cash,Waiting for parts,,Prefers a call in the morning
+T-1461,"Jan 31, 2025",,Jonas Bloom,jonas.bloom@example.net,Station,Full service,2.5,46,0%,115.00,Card,Waiting for parts,,Second visit this year
+T-1462,2025-08-25,2025-09-01,Carla Kessler,carla.kessler@example.net,Old Town,Gear tuning,1.75,48,15%,71.40,Cash,Returned,,Second visit this year
+T-1463,2025-02-05,,Hassan Dorn,hassan.dorn@example.org,Station,Full service,2.5,46,0%,115.00,Card,In repair,,
+T-1464,2025-08-14,2025-08-19,Tessa Kessler,tessa.kessler@example.org,Old Town,Puncture repair,0.75,48,10%,32.40,Cash,Returned,5,Noise when pedalling uphill
+T-1465,2025-10-27,2025-11-05,Dario Stone,dario.stone@example.net,Old Town,Puncture repair,1,48,0%,48.00,Transfer,Returned,2,"Bike left without a lock, stored inside"
+T-1466,1756641600,2025-09-02,Greta Kessler,greta.kessler@example.org,Station,Wheel truing,1.5,46,0%,69.00,Transfer,Returned,3,
+T-1467,2025-02-24,,Quinn Ibarra,quinn.ibarra@example.org,old town,Full service,2.75,48,0%,132.00,Card,In repair,,Noise when pedalling uphill
+T-1450,06/21/2025,2025-06-26,Greta Prado,greta.prado@example.org,Riverside,Puncture repair,0.5,44,20%,17.60,Transfer,Returned,,Second visit this year
+T-1468,11/26/2025,2025-12-01,Hassan Nyberg,hassan.nyberg@example.net,Station,Wheel truing,2.25,46,0%,103.50,Card,Returned,,
+T-1469,2025-12-06,2025-12-09,Kira Prado,kira.prado@example.net,Old Town,Gear tuning,1.75,48,0%,84.00,Transfer,Returned,5,Second visit this year
+T-1470,08/18/2025,2025-08-21,Greta Vidal,greta.vidal@example.org,Old Town,Full service,2.25,48,10%,97.20,Transfer,Returned,,Second visit this year
+T-1471,2025-08-06,2025-08-07,Elsa Quist,elsa.quist@example.net,Riverside,Full service,2,44,10%,79.20,Card,Returned,,Front tube replaced
+T-1472,05/14/2025,,Irene Lund,irene.lund@example.net,Station,Wheel truing,2.25,46,0%,103.50,Transfer,In repair,,Front tube replaced
+T-1473,2025-02-18,2025-02-22,Rosa Prado,rosa.prado@example.net,Old Town,Gear tuning,1.75,48,0%,84.00,Card,Returned,3,"Bike left without a lock, stored inside"
+T-1474,2025-10-14,,Nils Castell,nils.castell@example.net,Old Town,Gear tuning,60,48,0%,48.00,Card,Waiting for parts,,"Bike left without a lock, stored inside"
+T-1475,2025-10-10,2025-10-16,Sami Reyes,sami.reyes@example.org,Station,Brake adjustment,0.75,46,0%,34.50,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1476,1758369600,2025-09-22,Irene Arden,irene.arden@example.net,Station,Puncture repair,1,46,15%,39.10,Cash,Returned,2,
+T-1477,2025-04-19,2025-04-28,Tessa Dorn,tessa.dorn@example.com,Station,Brake adjustment,1.25,46,15%,57.50,Card,Returned,5,"Asked for a quote first, then said yes"
+T-1478,2025-11-22,2025-11-27,Tessa Castell,tessa.castell@example.org,Station,Puncture repair,0.5,46,0%,23.00,Card,Returned,4,Wants the old parts back
+T-1479,2025-07-11,2025-07-17,Olga Okoro,olga.okoro@example.net,Riverside,Gear tuning,1.5,44,0%,66.00,Transfer,Returned,2,Noise when pedalling uphill
+T-1480,2025-10-14,2025-10-16,Alma Faro,alma.faro@example.net,Old Town,Puncture repair,0.75,48,10%,32.40,Transfer,Returned,5,"Bike left without a lock, stored inside"
+T-1481,07/29/2025,2025-07-16,Marta Ekholm,marta.ekholm@example.com,Old Town,Brake adjustment,0.75,48,0%,36.00,Cash,Returned,5,"Asked for a quote first, then said yes"
+T-1482,2025-03-20,2025-03-25,Quinn Nyberg,quinn.nyberg@example.com,Riverside,Gear tuning,1.25,44,15%,46.75,Card,Returned,5,Front tube replaced
+T-1483,1738065600,2025-01-30,Kira Arden,kira.arden@example.net,Old Town,Brake adjustment,0.75,48,20%,28.80,TRANSFER,Returned,5,Second visit this year
+T-1484,19-02-2025,,Alma Castell,,Station,Puncture repair,0.75,46,0%,34.50,Card,In repair,,Front tube replaced
+T-1485,2025-08-15,,Quinn Grange,quinn.grange@example.net,Old Town,Gear tuning,1.5,48,0%,72.00,Transfer,In repair,,Prefers a call in the morning
+T-1486,05/27/2025,2025-06-03,Dario Castell,dario.castell@example.net,Riverside,Puncture repair,0.5,44,0%,22.00,Card,Returned,3,
+T-1487,2025-08-24,2025-08-29,Bruno Dorn,,Riverside,Wheel truing,2,44,0%,88.00,Transfer,Returned,4,Noise when pedalling uphill
+T-1488,2025-02-23,2025-02-25,Dario Kessler,,Riverside,Brake adjustment,0.75,44,0%,33.00,Cash,Returned,4,"Bike left without a lock, stored inside"
+T-1489,2025-08-21,2025-08-23,Carla Ekholm,carla.ekholm@example.com,Old Town,Wheel truing,2.25,48,20%,86.40,card,Returned,5,"Bike left without a lock, stored inside"
+T-1490,11/10/2025,2025-11-19,Irene Nyberg,irene.nyberg@example.net,Station,Puncture repair,1,46,0%,46.00,Cash,Returned,5,Front tube replaced
+T-1491,2025-09-09,2025-09-17,Farid Ekholm,farid.ekholm@example.com,Station,Gear tuning,1.5,46,0%,69.00,Transfer,Returned,4,"Asked for a quote first, then said yes"
+T-1492,2025-05-01,2025-05-08,Pablo Ekholm,pablo.ekholm@example.org,STATION,Gear tuning,1.75,46,15%,68.42,Cash,Returned,,
+T-1493,2025-05-27,2025-05-30,Alma Grange,alma.grange@example.net,Station,Gear tuning,1.5,46,0%,69.00,Cash,Returned,5,Wants the old parts back
+T-1494,"May 31, 2025",2025-06-01,Greta Prado,greta.prado@example.net,Old Town,Puncture repair,0.75,48,0%,36.00,Card,Returned,,
+T-1495,2025-07-27,,Greta Ekholm,greta.ekholm@example.net,RIVERSIDE,Wheel truing,1.25,44,0%,55.00,Card,Waiting for parts,,Front tube replaced
+T-1496,2025-11-24,2025-11-25,Farid Holt,farid.holt@example.net,Old Town,Full service,2,48,0%,96.00,Cash,Returned,3,Second visit this year
+T-1497,2025-08-11,2025-08-19,Greta Stone,greta.stone@example.net,Riverside,Puncture repair,0.5,44,0%,22.00,Cash,Returned,3,"Bike left without a lock, stored inside"
+T-1498,1748088000,2025-05-26,Leo Ekholm,leo.ekholm@example.com,Station,Full service,2.75,46,0%,126.50,CASH,Returned,5,Prefers a call in the morning
+T-1499,2025-04-05,2025-04-10,Kira Ibarra,kira.ibarra@example.org,Station,Brake adjustment,0.75,46,10%,31.05,Card,Returned,5,"Bike left without a lock, stored inside"
+T-1500,2025-07-04,2025-07-13,Irene Prado,irene.prado@example.net,Station,Full service,3,46,0%,138.00,Transfer,Returned,4,Front tube replaced
+T-1501,2025-11-11,2025-11-14,Elsa Stone,elsa.stone@example.net,Old Town,Puncture repair,1,48,0%,48.00,Transfer,Returned,4,Noise when pedalling uphill
+T-1502,1747224000,2025-05-21,Farid Holt,farid.holt@example.net,Riverside,Brake adjustment,0.75,44,0%,33.00,Card,Returned,3,
+T-1503,2025-06-22,,Rosa Ibarra,rosa.ibarra@example.net,Old Town,Gear tuning,1,48,0%,48.00,Card,In repair,,Noise when pedalling uphill
+T-1504,02/24/2025,2025-02-26,Farid Stone,farid.stone@example.com,Old Town,Full service,2.5,48,20%,96.00,Cash,Returned,5,
+T-1505,2025-04-05,,Alma Grange,alma.grange@example.net,Riverside,Brake adjustment,1.5,44,10%,59.40,cash,Waiting for parts,,
+T-1506,2025-11-23,2025-11-26,Hassan Prado,hassan.prado@example.org,Old Town,Brake adjustment,1.5,48,10%,64.80,Card,Returned,4,Prefers a call in the morning
+T-1507,03/07/2025,2025-03-08,Sami Stone,sami.stone@example.org,Old Town,Wheel truing,2,48,20%,96.00,Transfer,Returned,4,"Bike left without a lock, stored inside"
+T-1508,2025-01-11,2025-01-07,Marta Prado,marta.prado@example.net,Old Town,Wheel truing,2.25,48,10%,97.20,Card,Returned,2,"Bike left without a lock, stored inside"
+T-1509,08/03/2025,2025-08-06,Kira Ekholm,kira.ekholm@example.net,STATION,Wheel truing,1.25,46,0%,57.50,Cash,Returned,3,Wants the old parts back
+T-1510,22-10-2025,2025-10-31,Elsa Moreau,elsa.moreau@example.org,OLD TOWN,Wheel truing,2.25,48,0%,108.00,Card,Returned,,
+T-1511,02/10/2025,,Kira Moreau,kira.moreau@example.org,Station,Full service,2.75,46,10%,113.85,Cash,In repair,,Wants the old parts back
+T-1512,2025-05-13,2025-05-16,Pablo Grange,pablo.grange@example.com,Riverside,Full service,3,44,0%,132.00,Card,Returned,2,"Asked for a quote first, then said yes"
+T-1513,09-02-2025,2025-02-18,Elsa Faro,elsa.faro@example.org,Riverside,Full service,2.5,44,0%,110.00,Transfer,Returned,,"Bike left without a lock, stored inside"
+T-1514,24-05-2025,2025-05-31,Marta Castell,marta.castell@example.com,Old Town,Puncture repair,1,48,10%,43.20,Cash,Returned,,"Bike left without a lock, stored inside"
+T-1515,2025-07-11,2025-07-19,Dario Stone,dario.stone@example.com,Station,Puncture repair,0.75,46,10%,31.05,Transfer,Returned,5,Prefers a call in the morning
+T-1516,2025-09-09,2025-09-12,Pablo Stone,,Station,Full service,2.5,46,0%,115.00,Transfer,Returned,4,Prefers a call in the morning
+T-1517,2025-05-30,2025-05-31,Nils Faro,nils.faro@example.org,Station,Brake adjustment,1.5,46,0%,69.00,Cash,Returned,4,"Asked for a quote first, then said yes"
+T-1518,04/18/2025,2025-04-21,Irene Jansen,irene.jansen@example.com,Station,Puncture repair,0.5,46,0%,23.00,transfer,Returned,4,
+T-1519,2025-08-31,2025-09-09,Rosa Bloom,rosa.bloom@example.net,Old Town,Gear tuning,1.25,48,0%,60.00,Card,Returned,2,Prefers a call in the morning
+T-1520,"Apr 17, 2025",,Dario Grange,dario.grange@example.com,Old Town,Brake adjustment,1.25,48,0%,60.00,CARD,Waiting for parts,,Prefers a call in the morning
+T-1521,2025-12-01,2025-12-05,Elsa Nyberg,elsa.nyberg@example.org,Old Town,Brake adjustment,1.5,48,0%,72.00,Card,Returned,n/a,Wants the old parts back
+T-1522,1735819200,2025-01-08,Sami Holt,sami.holt@example.com,Riverside,Brake adjustment,1,44,0%,44.00,Cash,Returned,n/a,
+T-1523,11/10/2025,2025-11-13,Farid Moreau,farid.moreau@example.com,RIVERSIDE,Brake adjustment,1.5,44,10%,59.40,Cash,Returned,5,"Bike left without a lock, stored inside"
+T-1524,2025-10-21,,Irene Lund,irene.lund@example.net,Riverside,Puncture repair,0.5,44,0%,22.00,Transfer,In repair,,"Asked for a quote first, then said yes"
+T-1525,2025-10-28,2025-11-03,Bruno Dorn,bruno.dorn@example.org,Old Town,Puncture repair,0.75,48,0%,36.00,Cash,Returned,,Wants the old parts back
+T-1526,2025-05-02,2025-05-04,Quinn Grange,quinn.grange@example.com,Old Town,Wheel truing,2.25,48,0%,108.00,TRANSFER,Returned,,Wants the old parts back
+T-1527,2025-05-15,2025-05-24,Olga Castell,olga.castell@example.org,Riverside,Brake adjustment,1.25,44,0%,55.00,Card,Returned,5,
+T-1528,2025-02-05,2025-02-14,Tessa Kessler,tessa.kessler@example.org,Riverside,Wheel truing,2,44,0%,88.00,Card,Returned,4,Second visit this year
+T-1529,2025-09-24,2025-09-28,Nils Ibarra,nils.ibarra@example.org,Riverside,Wheel truing,1,44,0%,44.00,Card,Returned,,Front tube replaced
+T-1530,2025-06-19,2025-06-23,Farid Grange,farid.grange@example.net,old town,Full service,2.5,48,0%,120.00,Card,Returned,5,Wants the old parts back
+T-1531,2025-02-09,2025-02-13,Jonas Kessler,jonas.kessler@example.com,Riverside,Puncture repair,1,44,0%,44.00,Card,Returned,5,"Asked for a quote first, then said yes"
+T-1532,2025-06-02,2025-06-03,Jonas Castell,jonas.castell@example.com,Old Town,Full service,2.75,48,10%,118.80,Card,Returned,3,Noise when pedalling uphill
+T-1533,2025-08-16,2025-08-19,Nils Ekholm,nils.ekholm@example.net,STATION,Full service,2,46,0%,92.00,Cash,Returned,5,Wants the old parts back
+T-1534,2025-08-16,2025-08-21,Sami Stone,sami.stone@example.com,Station,Brake adjustment,1.5,46,0%,69.00,TRANSFER,Returned,3,Noise when pedalling uphill
+T-1535,2025-07-20,2025-07-27,Kira Faro,kira.faro@example.net,station,Wheel truing,2.25,46,0%,103.50,Cash,Returned,4,
+T-1536,2025-05-29,2025-06-06,Dario Vidal,dario.vidal@example.net,Old Town,Full service,2.25,48,20%,108.00,Card,Returned,4,Noise when pedalling uphill
+T-1537,2025-04-02,2025-04-05,Alma Stone,alma.stone@example.net,Riverside,Brake adjustment,1.5,44,0%,66.00,Card,Returned,4,Front tube replaced
+T-1538,10/27/2025,2025-11-02,Olga Grange,olga.grange@example.com,Old Town,Wheel truing,1,48,0%,48.00,Cash,Returned,5,"Bike left without a lock, stored inside"
+T-1539,11/21/2025,2025-11-27,Farid Moreau,farid.moreau@example.net,Riverside,Full service,3,44,0%,132.00,Cash,Returned,2,Second visit this year
+T-1540,08/31/2025,2025-09-06,Bruno Lund,bruno.lund@example.org,Station,Wheel truing,1.25,46,0%,57.50,Cash,Returned,,"Asked for a quote first, then said yes"
+T-1541,2025-02-28,2025-03-03,Leo Jansen,leo.jansen@example.org,Riverside,Puncture repair,0.5,44,15%,18.70,CASH,Returned,5,
+T-1542,2025-11-06,2025-11-11,Carla Okoro,carla.okoro@example.com,Old Town,Brake adjustment,1.5,48,20%,72.00,Transfer,Returned,2,Noise when pedalling uphill
+T-1543,2025-02-19,2025-02-28,Jonas Ibarra,jonas.ibarra@example.net,Station,Brake adjustment,1.5,46,0%,69.00,Card,Returned,n/a,Wants the old parts back
+T-1544,2025-09-22,2025-09-23,Quinn Bloom,quinn.bloom@example.com,Riverside,Gear tuning,1,44,0%,44.00,Card,Returned,,Prefers a call in the morning
+T-1545,2025-02-24,2025-02-25,Hassan Dorn,hassan.dorn@example.net,station,Brake adjustment,1,46,0%,46.00,Card,Returned,4,
+T-1546,2025-05-13,2025-05-18,Marta Lund,marta.lund@example.org,Riverside,Wheel truing,1,44,0%,44.00,cash,Returned,4,Prefers a call in the morning
+T-1547,"Feb 03, 2025",2025-02-05,Bruno Faro,bruno.faro@example.org,Station,Gear tuning,1,46,20%,46.00,Card,Returned,4,Noise when pedalling uphill
+T-1548,1750593600,2025-06-28,Alma Prado,alma.prado@example.com,Station,Brake adjustment,1.25,46,20%,57.50,Transfer,Returned,4,Wants the old parts back
+T-1549,27-04-2025,2025-05-05,Sami Ibarra,sami.ibarra@example.org,Old Town,Puncture repair,0.5,48,20%,19.20,TRANSFER,Returned,4,Second visit this year
+T-1550,13-07-2025,2025-07-17,Marta Moreau,marta.moreau@example.org,Old Town,Puncture repair,0.75,48,0%,36.00,transfer,Returned,4,Wants the old parts back
+T-1551,04/30/2025,,Elsa Nyberg,elsa.nyberg@example.com,Station,Wheel truing,2,46,0%,92.00,Card,Waiting for parts,,
+T-1552,2025-11-20,2025-11-27,Bruno Castell,bruno.castell@example.net,Station,Puncture repair,0.5,46,0%,23.00,Transfer,Returned,4,Prefers a call in the morning
+T-1553,05/08/2025,,Sami Reyes,sami.reyes@example.net,Station,Wheel truing,1.75,46,0%,80.50,Transfer,Waiting for parts,,Second visit this year
+T-1554,2025-06-14,,Irene Arden,irene.arden@example.net,Old Town,Gear tuning,1.75,48,20%,67.20,Transfer,In repair,,Second visit this year
+T-1555,2025-01-03,2025-01-05,Kira Reyes,kira.reyes@example.org,Station,Brake adjustment,1.25,46,0%,57.50,Transfer,Returned,n/a,Front tube replaced
+T-1556,2025-02-10,2025-02-19,Quinn Ibarra,quinn.ibarra@example.net,Old Town,Full service,2.25,48,0%,108.00,Transfer,Returned,2,Wants the old parts back
+T-1557,2025-08-20,2025-08-29,Sami Kessler,sami.kessler@example.org,Riverside,Brake adjustment,1,44,0%,44.00,Transfer,Returned,4,
+T-1558,2025-03-21,2025-03-26,Quinn Holt,quinn.holt@example.org,Riverside,Puncture repair,1,44,0%,44.00,Card,Returned,5,Noise when pedalling uphill
+T-1559,2025-06-09,2025-05-26,Olga Moreau,olga.moreau@example.net,Station,Gear tuning,1.75,46,15%,68.42,Transfer,Returned,5,
+T-1560,06-09-2025,,Alma Kessler,alma.kessler@example.net,Old Town,Gear tuning,1.5,48,0%,72.00,Card,Waiting for parts,,Prefers a call in the morning
+T-1561,2025-03-04,2025-03-13,Carla Kessler,carla.kessler@example.org,OLD TOWN,Puncture repair,0.5,48,20%,19.20,Cash,Returned,5,"Asked for a quote first, then said yes"
+T-1562,2025-08-14,2025-08-16,Bruno Stone,bruno.stone@example.org,Riverside,Wheel truing,1,44,0%,44.00,Cash,Returned,,"Asked for a quote first, then said yes"
+T-1563,1764331200,,Tessa Arden,tessa.arden@example.net,Old Town,Wheel truing,2.25,48,0%,108.00,Card,Waiting for parts,,Wants the old parts back
+T-1564,2025-09-26,2025-09-29,Elsa Faro,elsa.faro@example.com,Old Town,Puncture repair,1,48,15%,40.80,Cash,Returned,,Prefers a call in the morning
+T-1565,2025-08-30,2025-08-31,Nils Stone,,Riverside,Gear tuning,1.5,44,0%,66.00,Card,Returned,,Prefers a call in the morning
+T-1566,26-06-2025,2025-07-04,Marta Reyes,marta.reyes@example.com,Old Town,Gear tuning,2,48,0%,96.00,CARD,Returned,4,
+T-1567,2025-01-27,2025-01-29,Sami Kessler,sami.kessler@example.net,Riverside,Brake adjustment,1,44,0%,44.00,Card,Returned,n/a,"Bike left without a lock, stored inside"
+T-1568,2025-03-21,2025-03-29,Quinn Okoro,quinn.okoro@example.net,Old Town,Full service,3,48,15%,122.40,Card,Returned,4,
+T-1569,1750248000,,Dario Castell,dario.castell@example.net,Old Town,Full service,3,48,0%,144.00,Transfer,In repair,,Second visit this year
+T-1570,09/26/2025,,Nils Ekholm,nils.ekholm@example.org,Old Town,Brake adjustment,1.25,48,0%,60.00,Transfer,In repair,,Prefers a call in the morning
+T-1571,20-10-2025,2025-10-29,Bruno Castell,bruno.castell@example.com,Riverside,Wheel truing,1.75,44,10%,69.30,CARD,Returned,,Front tube replaced
+T-1572,1752494400,,Pablo Kessler,pablo.kessler@example.com,Old Town,Full service,2.75,48,0%,132.00,Cash,Waiting for parts,,Front tube replaced
+T-1573,2025-09-21,2025-09-30,Sami Moreau,sami.moreau@example.com,Old Town,Wheel truing,1.75,48,0%,84.00,Card,Returned,3,
+T-1574,2025-05-14,2025-05-20,Irene Holt,,Old Town,Puncture repair,1,48,0%,48.00,Cash,Returned,,Wants the old parts back
+T-1575,10/09/2025,2025-10-15,Carla Jansen,carla.jansen@example.org,Old Town,Wheel truing,1.75,48,0%,84.00,CASH,Returned,2,
+T-1576,23-08-2025,2025-08-26,Sami Grange,sami.grange@example.org,Station,Brake adjustment,1.25,46,10%,51.75,Card,Returned,5,Wants the old parts back
+T-1577,2025-02-01,2025-02-08,Irene Castell,irene.castell@example.com,Station,Puncture repair,1,46,20%,36.80,TRANSFER,Returned,4,
+T-1578,2025-02-09,2025-02-13,Olga Okoro,olga.okoro@example.org,station,Brake adjustment,1,46,0%,46.00,Cash,Returned,3,Noise when pedalling uphill
+T-1579,03/20/2025,2025-03-21,Hassan Dorn,hassan.dorn@example.com,Old Town,Wheel truing,1.25,48,0%,60.00,Cash,Returned,4,Second visit this year
+T-1580,2025-03-06,2025-03-12,Tessa Kessler,tessa.kessler@example.net,Station,Puncture repair,1,46,0%,46.00,Transfer,Returned,2,Prefers a call in the morning
+T-1581,2025-05-28,2025-06-01,Marta Arden,marta.arden@example.org,Riverside,Full service,2.5,44,0%,110.00,Card,Returned,5,
+T-1582,2025-10-28,2025-11-02,Leo Ekholm,leo.ekholm@example.com,Station,Brake adjustment,1,46,0%,46.00,Transfer,Returned,5,Second visit this year
+T-1583,20-08-2025,2025-08-25,Pablo Reyes,pablo.reyes@example.org,Old Town,Brake adjustment,0.75,48,0%,36.00,Cash,Returned,,Noise when pedalling uphill
+T-1584,"Sep 04, 2025",2025-09-07,Kira Grange,kira.grange@example.org,Old Town,Brake adjustment,1.5,48,0%,72.00,Cash,Returned,3,Second visit this year
+T-1585,2025-08-27,2025-09-01,Irene Ekholm,irene.ekholm@example.net,Riverside,Full service,2,44,0%,88.00,Cash,Returned,3,
+T-1586,"Jun 13, 2025",2025-06-19,Carla Dorn,carla.dorn@example.net,Riverside,Brake adjustment,1,44,0%,44.00,CARD,Returned,3,Wants the old parts back
+T-1587,"Feb 02, 2025",2025-02-03,Dario Faro,dario.faro@example.com,RIVERSIDE,Brake adjustment,1,44,15%,37.40,Card,Returned,4,Wants the old parts back
+T-1588,21-02-2025,2025-02-27,Olga Bloom,olga.bloom@example.com,Riverside,Brake adjustment,1,44,0%,44.00,Cash,Returned,n/a,Second visit this year
+T-1589,2025-07-11,2025-07-19,Pablo Ekholm,pablo.ekholm@example.org,Old Town,Wheel truing,1.75,48,15%,71.40,card,Returned,5,Prefers a call in the morning
+T-1590,2025-05-12,2025-05-16,Elsa Castell,elsa.castell@example.org,Old Town,Brake adjustment,1.25,48,0%,60.00,Transfer,Returned,5,Prefers a call in the morning
+T-1591,2025-08-04,2025-08-05,Elsa Vidal,,Station,Brake adjustment,1.5,46,0%,69.00,Transfer,Returned,3,
+T-1592,2025-06-20,2025-06-25,Elsa Moreau,elsa.moreau@example.net,Old Town,Wheel truing,1.25,48,0%,60.00,Transfer,Returned,5,
+T-1593,2025-02-26,2025-03-06,Irene Jansen,irene.jansen@example.net,riverside,Wheel truing,2,44,0%,88.00,Transfer,Returned,4,Prefers a call in the morning
+T-1594,1756296000,2025-09-05,Sami Castell,sami.castell@example.com,Old Town,Full service,2.25,48,0%,108.00,Cash,Returned,4,"Asked for a quote first, then said yes"
+T-1595,08/11/2025,2025-08-12,Rosa Arden,rosa.arden@example.com,Riverside,Gear tuning,1.75,44,0%,77.00,Transfer,Returned,n/a,
+T-1596,2025-03-25,2025-04-02,Carla Moreau,carla.moreau@example.org,old town,Brake adjustment,1.25,48,0%,60.00,Card,Returned,4,Noise when pedalling uphill
+T-1597,05/11/2025,2025-05-19,Quinn Castell,quinn.castell@example.com,Riverside,Puncture repair,0.5,44,20%,17.60,Transfer,Returned,3,Front tube replaced
+T-1598,2025-07-01,2025-07-04,Leo Stone,leo.stone@example.com,Old Town,Brake adjustment,1.25,48,10%,54.00,Card,Returned,4,Front tube replaced
+T-1599,2025-01-17,2025-01-18,Marta Moreau,marta.moreau@example.net,Riverside,Brake adjustment,1.25,44,0%,55.00,Transfer,Returned,3,"Asked for a quote first, then said yes"
+T-1600,2025-02-11,2025-02-17,Bruno Nyberg,bruno.nyberg@example.com,Riverside,Full service,2.75,44,10%,108.90,Card,Returned,4,Prefers a call in the morning
